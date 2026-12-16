@@ -1,35 +1,2426 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#161616"><title>IBM SkillsBuild | University Education India — Leadership Pulse</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet"><script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<style>
-:root{--blue:#0f62fe;--ink:#161616;--gray:#525252;--line:#e0e0e0;--paper:#f4f7fb;--teal:#009d9a;--green:#24a148;--purple:#8a3ffc;--red:#da1e28;--amber:#f1c21b;--pink:#ee538b}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px 'IBM Plex Sans',sans-serif}header{background:linear-gradient(125deg,#161616,#12161f);color:#fff;border-bottom:4px solid var(--blue);padding:17px clamp(16px,4vw,48px);display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:14px}.logo{background:var(--blue);padding:6px 12px;border-radius:4px;font-weight:700;letter-spacing:.5px}.heading h1{font-size:20px;margin:0;font-weight:600}.heading p{color:#c6c6c6;font-size:12px;margin:3px 0 0}.header-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.btn{border:1px solid #ffffff55;border-radius:4px;background:#ffffff12;color:white;padding:7px 11px;font:500 12px inherit;cursor:pointer}.btn:hover{background:#ffffff2a}.nav{background:white;border-bottom:1px solid var(--line);padding:0 clamp(12px,4vw,48px);display:flex;gap:4px;overflow:auto}.nav button{white-space:nowrap;border:0;border-bottom:2px solid transparent;background:none;padding:13px 12px;color:#525252;font:500 13px inherit;cursor:pointer}.nav button.active{border-color:var(--blue);color:var(--blue);font-weight:600}main{max-width:1550px;margin:auto;padding:22px clamp(14px,4vw,48px) 50px}.pane{display:none}.pane.active{display:block;animation:fade .18s ease}@keyframes fade{from{opacity:.5;transform:translateY(3px)}}.pulse,.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:13px;margin-bottom:18px}.pulse article,.kpi,.card{background:white;border-radius:7px;box-shadow:0 2px 6px #0000000d}.pulse article{padding:14px 16px;border-left:4px solid var(--blue)}.pulse .green{border-color:var(--green)}.pulse .red{border-color:var(--red)}.pulse .amber{border-color:var(--amber)}.pulse .purple{border-color:var(--purple)}.tag{font-size:10px;text-transform:uppercase;letter-spacing:.5px;font-weight:700;color:var(--gray)}.pulse h3{font-size:14px;margin:6px 0}.pulse p{font-size:12px;line-height:1.5;color:#393939;margin:0}.kpi{padding:16px;border-top:4px solid var(--blue)}.kpi.teal{border-color:var(--teal)}.kpi.purple{border-color:var(--purple)}.kpi.pink{border-color:var(--pink)}.kpi h3{font-size:11px;color:#6f6f6f;letter-spacing:.5px;text-transform:uppercase;margin:0}.value{font:600 27px 'IBM Plex Mono',monospace;margin:7px 0 2px}.target{font-size:11px;color:#6f6f6f}.track{height:6px;background:#f4f4f4;border-radius:4px;margin:10px 0 7px;overflow:hidden}.track span{height:100%;display:block;background:var(--blue)}.card{padding:18px;margin-bottom:18px}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.grid3{display:grid;grid-template-columns:2fr 1fr;gap:18px}.cardhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;border-bottom:1px solid #f4f4f4;padding-bottom:10px;margin-bottom:14px}.cardhead h2{font-size:15px;margin:0}.cardhead p{font-size:11px;color:#6f6f6f;margin:3px 0 0}.chart{height:250px;position:relative}.badge{display:inline-block;border-radius:12px;background:#edf5ff;color:#0043ce;padding:3px 8px;font-size:10px;font-weight:600;white-space:nowrap}.notice{background:#edf5ff;border:1px solid #d0e2ff;border-left:4px solid var(--blue);padding:11px 14px;border-radius:4px;margin-bottom:18px;color:#002d9c;font-size:12px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:12px}th{background:#f4f4f4;color:#393939;padding:9px 10px;border-bottom:2px solid var(--line);white-space:nowrap}td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}tr:hover td{background:#f8faff}.pill{font-size:10px;font-weight:600;padding:3px 7px;border-radius:4px;background:#defbe6;color:#24a148;white-space:nowrap}.pill.amber{background:#fcf4d6;color:#8a6800}.pill.red{background:#fff1f1;color:#da1e28}.pill.blue{background:#edf5ff;color:#0043ce}.pill.purple{background:#e8daff;color:#8a3ffc}.summary{display:grid;gap:9px}.summary div{display:flex;justify-content:space-between;gap:10px;padding:11px;background:#defbe6;border-radius:4px}.summary div:nth-child(2){background:#edf5ff}.summary div:nth-child(3){background:#9ef0f0}.summary div:nth-child(4){background:#e8daff}.summary strong:last-child{font-family:'IBM Plex Mono',monospace}footer{text-align:center;background:white;border-top:1px solid var(--line);padding:18px;color:#6f6f6f;font-size:11px}.workstreams{display:grid;gap:12px}.work{padding:13px 15px;border-left:4px solid var(--green);background:#fbfffc;border-radius:4px}.work h3{font-size:13px;margin:0 0 4px}.work p{font-size:12px;color:#525252;margin:3px 0;line-height:1.45}.rfqs{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}.rfq h3{font-size:14px}.rfq p{font-size:12px;line-height:1.5}.mono{font-family:'IBM Plex Mono',monospace}.small{font-size:11px;color:#6f6f6f}@media(max-width:850px){.grid2,.grid3{grid-template-columns:1fr}.heading h1{font-size:17px}}@media print{header .header-actions,.nav{display:none}main{padding:10px}.pane{display:block!important;break-after:page}.card,.kpi,.pulse article{box-shadow:none;border:1px solid var(--line)}}
-</style></head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBM SkillsBuild | University Education India — Leadership Pulse</title>
+    <!-- IBM Plex Sans Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <!-- SheetJS for Excel Parsing and Generating -->
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <style>
+        :root {
+            --ibm-blue-60: #0f62fe;
+            --ibm-blue-70: #0043ce;
+            --ibm-blue-80: #002d9c;
+            --ibm-blue-10: #edf5ff;
+            --ibm-blue-20: #d0e2ff;
+            --ibm-gray-100: #161616;
+            --ibm-gray-90: #262626;
+            --ibm-gray-80: #393939;
+            --ibm-gray-70: #525252;
+            --ibm-gray-60: #6f6f6f;
+            --ibm-gray-20: #e0e0e0;
+            --ibm-gray-10: #f4f4f4;
+            --ibm-white: #ffffff;
+            --ibm-teal-50: #009d9a;
+            --ibm-teal-20: #9ef0f0;
+            --ibm-purple-60: #8a3ffc;
+            --ibm-purple-20: #e8daff;
+            --ibm-cyan-40: #1192e8;
+            --ibm-green-50: #24a148;
+            --ibm-green-10: #defbe6;
+            --ibm-yellow-30: #f1c21b;
+            --ibm-yellow-10: #fcf4d6;
+            --ibm-red-60: #da1e28;
+            --ibm-red-10: #fff1f1;
+            --ibm-magenta-60: #ee538b;
+
+            --font-main: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'IBM Plex Mono', monospace;
+            --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 6px 16px rgba(0, 0, 0, 0.12);
+            --radius-sm: 4px;
+            --radius-md: 8px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: #f4f7fb;
+            color: var(--ibm-gray-100);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Top Header */
+        header.dashboard-header {
+            background: linear-gradient(135deg, var(--ibm-gray-100) 0%, #12161f 100%);
+            color: var(--ibm-white);
+            padding: 16px 36px;
+            border-bottom: 4px solid var(--ibm-blue-60);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .ibm-logo-badge {
+            background-color: var(--ibm-blue-60);
+            color: var(--ibm-white);
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 1px;
+            padding: 5px 12px;
+            border-radius: var(--radius-sm);
+            text-transform: uppercase;
+        }
+
+        .header-title h1 {
+            font-size: 20px;
+            font-weight: 600;
+            letter-spacing: -0.3px;
+        }
+
+        .header-title p {
+            color: var(--ibm-gray-20);
+            font-size: 12.5px;
+            margin-top: 2px;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            font-family: var(--font-main);
+            font-size: 12px;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .btn-primary { background-color: var(--ibm-blue-60); color: var(--ibm-white); }
+        .btn-primary:hover { background-color: var(--ibm-blue-70); }
+
+        .btn-secondary { background-color: rgba(255, 255, 255, 0.1); color: var(--ibm-white); border-color: rgba(255, 255, 255, 0.2); }
+        .btn-secondary:hover { background-color: rgba(255, 255, 255, 0.2); }
+
+        .btn-edit { background-color: #f1c21b; color: #161616; font-weight: 600; }
+        .btn-edit:hover { background-color: #d2a106; }
+
+        .btn-excel { background-color: #24a148; color: var(--ibm-white); font-weight: 600; }
+        .btn-excel:hover { background-color: #198038; }
+
+        .btn-template { background-color: var(--ibm-purple-60); color: var(--ibm-white); font-weight: 600; }
+        .btn-template:hover { background-color: #6929c4; }
+
+        .btn-danger { background-color: var(--ibm-red-60); color: var(--ibm-white); }
+        .btn-sm { font-size: 11px; padding: 4px 8px; }
+
+        /* Edit Mode Switch Toggle */
+        .live-edit-toggle-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 4px 10px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            font-size: 12px;
+            color: #fff;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .toggle-switch {
+            position: relative;
+            width: 32px;
+            height: 18px;
+            background: #525252;
+            border-radius: 10px;
+            transition: background 0.2s;
+        }
+
+        .toggle-switch.on {
+            background: #24a148;
+        }
+
+        .toggle-switch-thumb {
+            position: absolute;
+            top: 2px;
+            left: 2px;
+            width: 14px;
+            height: 14px;
+            background: #fff;
+            border-radius: 50%;
+            transition: transform 0.2s;
+        }
+
+        .toggle-switch.on .toggle-switch-thumb {
+            transform: translateX(14px);
+        }
+
+        /* Navigation Bar */
+        .filter-bar {
+            background-color: var(--ibm-white);
+            padding: 8px 36px;
+            border-bottom: 1px solid var(--ibm-gray-20);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .tabs-nav {
+            display: flex;
+            gap: 4px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            padding: 7px 12px;
+            font-family: var(--font-main);
+            font-size: 12.5px;
+            font-weight: 500;
+            color: var(--ibm-gray-70);
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .tab-btn:hover { color: var(--ibm-blue-60); }
+        .tab-btn.active { color: var(--ibm-blue-60); border-bottom-color: var(--ibm-blue-60); font-weight: 600; }
+
+        .tab-count {
+            background: var(--ibm-gray-10);
+            color: var(--ibm-gray-80);
+            font-size: 11px;
+            padding: 1px 6px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        .tab-btn.active .tab-count { background: var(--ibm-blue-10); color: var(--ibm-blue-70); }
+
+        /* Inline Editable Styles when Live Edit Mode is ON */
+        body.live-edit-active [contenteditable="true"] {
+            outline: 1.5px dashed var(--ibm-blue-60) !important;
+            outline-offset: 3px;
+            background-color: rgba(15, 98, 254, 0.04) !important;
+            border-radius: 2px;
+            cursor: text !important;
+            transition: background 0.2s;
+        }
+
+        body.live-edit-active [contenteditable="true"]:focus {
+            outline: 2px solid var(--ibm-blue-60) !important;
+            background-color: rgba(15, 98, 254, 0.08) !important;
+        }
+
+        body.live-edit-active .editable-container:hover {
+            box-shadow: 0 0 0 2px var(--ibm-yellow-30) !important;
+            position: relative;
+        }
+
+        .live-edit-notice-bar {
+            display: none;
+            background: #fff8e1;
+            border-bottom: 1px solid #ffe082;
+            padding: 8px 36px;
+            font-size: 12.5px;
+            color: #5d4037;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        body.live-edit-active .live-edit-notice-bar {
+            display: flex;
+        }
+
+        /* Main Container */
+        main.dashboard-container {
+            padding: 22px 36px 60px 36px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        .tab-pane { display: none; }
+        .tab-pane.active { display: block; animation: fadeIn 0.2s ease-in-out; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(3px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Pulse Callout Cards */
+        .leadership-pulse-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 14px;
+            margin-bottom: 22px;
+        }
+
+        .pulse-card {
+            background: var(--ibm-white);
+            border-radius: var(--radius-md);
+            padding: 14px 16px;
+            box-shadow: var(--shadow-card);
+            border-left: 4px solid var(--ibm-blue-60);
+            position: relative;
+        }
+
+        .pulse-card.green { border-left-color: var(--ibm-green-50); background-color: #fbfffc; }
+        .pulse-card.red { border-left-color: var(--ibm-red-60); background-color: #fff9f9; }
+        .pulse-card.amber { border-left-color: var(--ibm-yellow-30); background-color: #fffdf5; }
+        .pulse-card.purple { border-left-color: var(--ibm-purple-60); background-color: #faf7ff; }
+
+        .pulse-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 4px;
+        }
+
+        .pulse-tag {
+            font-size: 10.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .pulse-card.green .pulse-tag { color: var(--ibm-green-50); }
+        .pulse-card.red .pulse-tag { color: var(--ibm-red-60); }
+        .pulse-card.amber .pulse-tag { color: #8a6800; }
+        .pulse-card.purple .pulse-tag { color: var(--ibm-purple-60); }
+
+        .pulse-title {
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--ibm-gray-100);
+            margin-bottom: 3px;
+        }
+
+        .pulse-text {
+            font-size: 12px;
+            color: var(--ibm-gray-80);
+            line-height: 1.45;
+        }
+
+        /* KPI Cards Grid */
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .kpi-card {
+            background-color: var(--ibm-white);
+            border-radius: var(--radius-md);
+            padding: 18px;
+            box-shadow: var(--shadow-card);
+            border-top: 4px solid var(--ibm-blue-60);
+            position: relative;
+        }
+
+        .kpi-card.blue { border-top-color: var(--ibm-blue-60); }
+        .kpi-card.teal { border-top-color: var(--ibm-teal-50); }
+        .kpi-card.purple { border-top-color: var(--ibm-purple-60); }
+        .kpi-card.magenta { border-top-color: var(--ibm-magenta-60); }
+        .kpi-card.green { border-top-color: var(--ibm-green-50); }
+        .kpi-card.yellow { border-top-color: var(--ibm-yellow-30); }
+        .kpi-card.red { border-top-color: var(--ibm-red-60); }
+
+        .kpi-title {
+            font-size: 11.5px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--ibm-gray-60);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .kpi-value-row {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            margin: 8px 0 4px 0;
+        }
+
+        .kpi-value {
+            font-size: 30px;
+            font-weight: 700;
+            color: var(--ibm-gray-100);
+            font-family: var(--font-mono);
+        }
+
+        .kpi-target {
+            font-size: 12.5px;
+            color: var(--ibm-gray-60);
+            font-family: var(--font-mono);
+        }
+
+        .progress-bar-wrap {
+            height: 6px;
+            background-color: var(--ibm-gray-10);
+            border-radius: 3px;
+            overflow: hidden;
+            margin: 8px 0;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            background-color: var(--ibm-blue-60);
+            border-radius: 3px;
+            transition: width 0.4s ease;
+        }
+
+        .kpi-meta {
+            font-size: 11.5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--ibm-gray-60);
+        }
+
+        .pct-achieved {
+            font-weight: 700;
+            font-family: var(--font-mono);
+        }
+
+        .pct-high { color: var(--ibm-green-50); }
+        .pct-med { color: var(--ibm-blue-60); }
+        .pct-warn { color: #b28600; }
+
+        /* Card Layouts */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 22px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            margin-bottom: 22px;
+        }
+
+        @media (max-width: 1100px) {
+            .grid-2, .grid-3 { grid-template-columns: 1fr; }
+        }
+
+        .card {
+            background-color: var(--ibm-white);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            box-shadow: var(--shadow-card);
+            position: relative;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 16px;
+            border-bottom: 1px solid var(--ibm-gray-10);
+            padding-bottom: 10px;
+        }
+
+        .card-header h2 { font-size: 15.5px; font-weight: 600; color: var(--ibm-gray-100); }
+        .card-header p { font-size: 11.5px; color: var(--ibm-gray-60); margin-top: 2px; }
+
+        .card-badge {
+            font-size: 11px;
+            font-weight: 600;
+            padding: 3px 8px;
+            border-radius: 12px;
+            background-color: var(--ibm-blue-10);
+            color: var(--ibm-blue-70);
+            white-space: nowrap;
+        }
+
+        .chart-container {
+            position: relative;
+            height: 260px;
+            width: 100%;
+        }
+
+        /* Data Tables */
+        .data-table-container { overflow-x: auto; }
+
+        table.data-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 12px;
+        }
+
+        table.data-table th {
+            background-color: var(--ibm-gray-10);
+            color: var(--ibm-gray-80);
+            font-weight: 600;
+            padding: 9px 11px;
+            border-bottom: 2px solid var(--ibm-gray-20);
+            white-space: nowrap;
+        }
+
+        table.data-table td {
+            padding: 9px 11px;
+            border-bottom: 1px solid var(--ibm-gray-20);
+            vertical-align: middle;
+        }
+
+        table.data-table tr:hover { background-color: #f8faff; }
+
+        /* RAG & Status Badges */
+        .badge {
+            display: inline-block;
+            padding: 3px 7px;
+            border-radius: 4px;
+            font-size: 10.5px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+        }
+
+        .badge-green { background-color: var(--ibm-green-10); color: var(--ibm-green-50); }
+        .badge-amber { background-color: var(--ibm-yellow-10); color: #8a6800; }
+        .badge-red { background-color: var(--ibm-red-10); color: var(--ibm-red-60); }
+        .badge-blue { background-color: var(--ibm-blue-10); color: var(--ibm-blue-70); }
+        .badge-purple { background-color: var(--ibm-purple-20); color: var(--ibm-purple-60); }
+
+        .priority-critical { color: var(--ibm-red-60); font-weight: 700; font-size: 11px; }
+        .priority-high { color: #b28600; font-weight: 600; font-size: 11px; }
+        .priority-medium { color: var(--ibm-teal-50); font-weight: 600; font-size: 11px; }
+
+        .mono-num { font-family: var(--font-mono); font-weight: 600; }
+
+        /* Notice Banner */
+        .notice-banner {
+            background-color: var(--ibm-blue-10);
+            border: 1px solid var(--ibm-blue-20);
+            border-left: 4px solid var(--ibm-blue-60);
+            padding: 10px 14px;
+            border-radius: var(--radius-sm);
+            margin-bottom: 18px;
+            font-size: 12px;
+            color: var(--ibm-blue-80);
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .notice-banner svg { flex-shrink: 0; margin-top: 2px; }
+
+        /* Modals & Template Drawer */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal-overlay.active { display: flex; }
+
+        .modal-box {
+            background: var(--ibm-white);
+            border-radius: var(--radius-md);
+            max-width: 1000px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border-top: 5px solid var(--ibm-blue-60);
+        }
+
+        .modal-header {
+            padding: 16px 22px;
+            border-bottom: 1px solid var(--ibm-gray-20);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-header h3 { font-size: 17px; font-weight: 600; color: var(--ibm-gray-100); }
+        .modal-body { padding: 20px 22px; }
+
+        .modal-footer {
+            padding: 14px 22px;
+            border-top: 1px solid var(--ibm-gray-20);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            background: var(--ibm-gray-10);
+        }
+
+        .modal-nav-tabs {
+            display: flex;
+            gap: 4px;
+            border-bottom: 1px solid var(--ibm-gray-20);
+            margin-bottom: 18px;
+            padding-bottom: 2px;
+            overflow-x: auto;
+        }
+
+        .modal-tab-btn {
+            background: none;
+            border: none;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--ibm-gray-70);
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            white-space: nowrap;
+        }
+
+        .modal-tab-btn.active {
+            color: var(--ibm-blue-60);
+            border-bottom-color: var(--ibm-blue-60);
+            font-weight: 600;
+        }
+
+        .form-section-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--ibm-blue-70);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin: 16px 0 10px 0;
+            border-bottom: 1px solid var(--ibm-gray-20);
+            padding-bottom: 4px;
+        }
+
+        .form-section-title:first-child { margin-top: 0; }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .form-group label { font-size: 11.5px; font-weight: 600; color: var(--ibm-gray-80); }
+
+        .form-group input, .form-group textarea, .form-group select {
+            font-family: var(--font-main);
+            font-size: 12.5px;
+            padding: 6px 9px;
+            border: 1px solid var(--ibm-gray-20);
+            border-radius: var(--radius-sm);
+            outline: none;
+        }
+
+        .form-group input:focus, .form-group textarea:focus { border-color: var(--ibm-blue-60); }
+
+        /* Template Dropdown / Cards */
+        .template-card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .template-card {
+            border: 1px solid var(--ibm-gray-20);
+            border-radius: var(--radius-md);
+            padding: 14px;
+            background: var(--ibm-white);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .template-card h4 { font-size: 13.5px; font-weight: 600; color: var(--ibm-gray-100); margin-bottom: 4px; }
+        .template-card p { font-size: 11.5px; color: var(--ibm-gray-70); margin-bottom: 12px; }
+
+        /* Footer */
+        footer.dashboard-footer {
+            margin-top: 40px;
+            padding: 18px 36px;
+            background-color: var(--ibm-white);
+            border-top: 1px solid var(--ibm-gray-20);
+            text-align: center;
+            font-size: 11.5px;
+            color: var(--ibm-gray-60);
+        }
+    </style>
+</head>
 <body>
-<header><div class="brand"><span class="logo">IBM SkillsBuild</span><div class="heading"><h1>University Education India — Weekly Leadership Pulse</h1><p>Targets: 250K UE Learners · 400K Bob Learners · 75K Bob Projects · Date: 16 December 2026</p></div></div><div class="header-actions"><button class="btn" onclick="window.print()">Print / PDF</button><a class="btn" href="https://github.com/manjunathgc1985-eng/ibm-skillsbuild-leadership-pulse" target="_blank" rel="noopener">Source repository</a></div></header>
-<nav class="nav" aria-label="Dashboard sections"><button class="active" data-tab="overview">1. Executive Readout & KPIs</button><button data-tab="partners">2. Partner Projections & A2O</button><button data-tab="states">3. State Pathways & AI Labs</button><button data-tab="procurement">4. 2027 Onboarding & RFQ</button><button data-tab="actions">5. Action & Decision Log</button></nav>
-<main>
-<section class="pane active" id="overview"><div class="pulse" id="pulse"></div><div class="kpis" id="kpis"></div><div class="grid2"><article class="card"><div class="cardhead"><div><h2>Target vs Actual Delivery (Annual Benchmark)</h2><p>Delivery against approved annual targets</p></div><span class="badge">Target Realization</span></div><div class="chart"><canvas id="deliveryChart"></canvas></div></article><article class="card"><div class="cardhead"><div><h2>Projected Volume by Key Pillar</h2><p>Relative distribution of delivery targets</p></div><span class="badge">Target Mix</span></div><div class="chart"><canvas id="mixChart"></canvas></div></article></div><article class="card"><div class="cardhead"><div><h2>Performance Snapshot Readout Table</h2><p>Auditable baseline metrics from the leadership review</p></div></div><div class="tablewrap"><table><thead><tr><th>Metric</th><th>Reported Actual</th><th>Annual Target</th><th>Achievement</th><th>Variance</th><th>Reporting Basis</th></tr></thead><tbody id="snapshot"></tbody></table></div></article></section>
-<section class="pane" id="partners"><div class="notice"><strong>Partner Projections & A2O Governance:</strong> Partner targets include UE learners, Bob learners, Bob projects and Access to Opportunities (internships, placements, corporate interviews).</div><div class="grid3"><article class="card"><div class="cardhead"><div><h2>Partner 2027 Volume Projections</h2><p>Projected UE learners vs Bob learners across delivery partners</p></div><span class="badge">2027 Scale</span></div><div class="chart"><canvas id="partnerChart"></canvas></div></article><article class="card"><div class="cardhead"><div><h2>Total Access to Opportunities</h2><p>Student job placements & internships</p></div></div><div class="summary" id="a2o"></div></article></div><article class="card"><div class="cardhead"><div><h2>Partner Delivery & 2027 Projections Master Register</h2><p>Actuals, projections, Bob projects and A2O</p></div></div><div class="tablewrap"><table><thead><tr><th>Partner</th><th>Category</th><th>UE Actual</th><th>UE '27 Proj</th><th>Bob Actual</th><th>Bob '27 Proj</th><th>Bob Projects Actual</th><th>Bob '27 Projects</th><th>A2O</th><th>Status</th><th>Key Action / Blocker</th></tr></thead><tbody id="partnerRows"></tbody></table></div></article></section>
-<section class="pane" id="states"><div class="grid2"><article class="card"><div class="cardhead"><div><h2>State Government Institutional Pathways</h2><p>Curriculum integration agreements & state rollouts</p></div><span class="badge">State Scale</span></div><div class="workstreams" id="stateCards"></div></article><article class="card"><div class="cardhead"><div><h2>Institutional AI Labs & Ecosystem Challenges</h2><p>Flagship labs and industry collaborations</p></div><span class="badge">Infrastructure</span></div><div class="workstreams" id="labCards"></div></article></div><article class="card"><div class="cardhead"><div><h2>Partnerships & Labs Workstream Tracking Matrix</h2><p>Achievement, milestones, owners and proof of progress</p></div></div><div class="tablewrap"><table><thead><tr><th>Workstream</th><th>Partner / Institution</th><th>Achievement</th><th>Stage</th><th>Pending Action</th><th>Owner</th><th>Priority</th><th>Window</th><th>Proof</th></tr></thead><tbody id="stateRows"></tbody></table></div></article></section>
-<section class="pane" id="procurement"><div class="cardhead"><div><h2>2027 Partner Onboarding & RFQ Pipeline Status</h2><p>Commercial evaluations, legal reconciliation, and verifiable milestones</p></div><span class="pill red">Critical Decision Required</span></div><div class="rfqs"><article class="card rfq"><h3>RFQ #01: Preferred Supplier <span class="pill amber">Commercial Review</span></h3><p><strong>Partner:</strong> EBSC Technologies / EduBridge</p><p><strong>Commercial:</strong> ₹2.35 Cr cited in note; revised ₹2.99 Cr (incl GST) scope discussed.</p><p><strong>Next Gate:</strong> Confirm final price, SOW, insurance & legal approvals.</p><p class="pill red">Agreement not yet executed; pricing reconciliation required.</p></article><article class="card rfq"><h3>RFQ #02: Multi-Bidder Evaluation <span class="pill purple">Selection Pending</span></h3><p><strong>Bidders:</strong> EduBridge, SkillUp, KPMG, Cadmaxx</p><p><strong>Proposed Scale:</strong> 400,000 engaged & ~100,000 applied outputs.</p><p><strong>Next Gate:</strong> Complete scoring, affordability & Bob feasibility.</p><p class="pill amber">Do not equate bidder proposal numbers with approved targets.</p></article><article class="card rfq"><h3>2027 SOW Milestone Architecture <span class="pill blue">In Progress</span></h3><p><strong>Scope:</strong> Quarterly UE learners, Bob learners, Bob projects & A2O.</p><p><strong>Next Gate:</strong> Define verifiable acceptance & payment release triggers.</p><p class="pill blue">Mandatory deduplicated platform reporting required.</p></article></div></section>
-<section class="pane" id="actions"><article class="card"><div class="cardhead"><div><h2>Action & Decision Log — Leadership Attention Registry</h2><p>Prioritized work items, RAG status, leadership asks, and definitions of done</p></div></div><div class="tablewrap"><table><thead><tr><th>ID</th><th>Priority</th><th>RAG</th><th>Work Item</th><th>Next Action</th><th>Owner</th><th>Window</th><th>Leadership Ask</th><th>Definition of Done</th></tr></thead><tbody id="actionRows"></tbody></table></div></article></section>
-</main><footer><strong>IBM SkillsBuild | University Education India</strong> · Weekly Leadership Pulse · Target: 250K UE · 400K Bob Learners · 75K Bob Projects · Prepared for Management</footer>
-<script>
-const kpis=[['UE Engaged Learners',142355,250000,'2026-27 partner-reported, to 31 Oct','blue'],['IBM Bob Engaged Learners',168400,400000,'Active Bob platform learners','teal'],['IBM Bob Projects Submitted',28600,75000,'Verified Bob capstone projects','purple'],['Faculty FDP / TTT',5257,9000,'To 31 Oct','pink']];
-const pulse=[['Key Progress','Institutional Pathways & AI Labs','MAHE HPC-GPU AI Lab opened (Aug 2026). AP (APSCHE / APSSDC) NCVET-aligned Naipunyam pathway, Telangana & Invest UP state agreements establish institutional scale.','green'],['At Risk / Blocked','IBM Bob Student Access Feasibility','Targeting 400K Bob learners & 75K Bob projects in 2027. Student access model requires CHQ closure before locking partner deliverable SOWs.','red'],['Data Integrity','Attribution & Deduplication','SkillUp platform vs grant mismatch (6,745 vs 6,859 vs 3,637) & NxtWave (3,976) attribution reconciliation ongoing. Do not merge hackathon/platform data with UE partner total.','amber'],['2027 Readiness','Procurement & SOW Milestones','RFQ#01 commercial closure (₹2.35 Cr vs ₹2.99 Cr incl GST) & RFQ#02 evaluation require clear decisions, financial sign-off, and verifiable payment triggers.','purple']];
-const partners=[['Edunet Foundation','Existing Partner',115785,140000,85200,180000,14800,35000,4850,'In delivery','Confirm refreshed Q3 figures and verified learning hours','green'],['1M1B','Existing Partner',22594,35000,18400,45000,3200,10000,1240,'In delivery','Green skills & AI hackathon pathway expansion','green'],['NxtWave','Existing Partner',3976,25000,12500,50000,2100,12000,1850,'Reconciliation','Reconcile platform student IDs before milestone sign-off','amber'],['SkillUp Tech India','Existing / 2027 Bidder',6745,20000,24100,45000,4800,8000,920,'Evidence review','Grant 5851 hackathon cohort; resolve 6,745 vs 6,859 report','blue'],['EduBridge / EBSC','2027 Preferred Supplier',0,25000,0,50000,0,8000,2500,'Contract review','RFQ#01 commercial closure (₹2.35 Cr vs ₹2.99 Cr incl GST)','amber'],['Cadmaxx Solutions','RFQ#02 Bidder',0,15000,0,30000,0,4500,1200,'Proposal eval','Technical scoring and Bob lab capability validation','purple'],['KPMG India','RFQ#02 Bidder',0,20000,0,40000,0,6500,2000,'Proposal eval','Enterprise partner linkages and A2O corporate hiring channel','purple'],['Hactiv8 & ICT Academy','Engagement Partners',0,10000,0,20000,0,3000,650,'Needs update','Finalize 2027 activity calendar and institutional scope','amber']];
-const states=[['Andhra Pradesh','APSCHE / APSSDC','Agreement signed; NCVET content & Naipunyam pathway','Activation','Confirm institution rollout, usage data & hackathon concept','UE + state','High','Q1 planning','Institution & learner adoption evidence','green'],['Telangana','State government','Agreement signed','Activation pending','Finalise implementation owner, colleges and faculty plan','UE + state','High','Q1 planning','Approved milestones & institution list','amber'],['Uttar Pradesh','Invest UP','MoU signed','Pilot design','Identify universities and feasibility of curriculum integration','UE + Invest UP','Medium','Q1 planning','Institution commitments','blue'],['Karmayogi Bharat','iGOT','Steering Committee approval','Legal review','Agree MoU/content hosting route','Legal + UE','High','Pending review','Executed documentation','purple'],['MAHE','University / AI Lab','HPC-GPU AI Lab inaugurated Aug 2026','Utilisation','Define utilisation, research and project measures','UE + MAHE','Medium','Q1 2027','Monthly lab activity evidence','green'],['GSV','University / AI Lab','Opening targeted Jan 2027','Readiness','Confirm commissioning, launch and faculty activation','UE + GSV','High','Jan 2027 planned','Readiness sign-off','amber'],['IPU / VSSUT','Institutional AI Lab','Tender / compliance follow-up','Pending','Clarify procurement, readiness and grant documentation','UE + institutions','Medium','To confirm','Approved scope and compliance','amber'],['Industry Challenges','Salesforce / MongoDB / Snowflake','Exploratory challenges','Exploration','Agree interest, problems, tools, mentoring and guardrails','UE + partners','Medium','To confirm','Written commitment before announcement','purple']];
-const actions=[['A01','Critical','red','BLOCKED','Bob student access / alternatives','Obtain CHQ decision on approved hands-on option & communicate partner guidance','CHQ + UE','Before 2027 launch','Confirm escalation path','Approved access model / revised SOW'],['A02','Critical','amber','In progress','RFQ#01 contract closure','Resolve final pricing, insurance, financial and legal approvals','Procurement + Legal','Before onboarding','Prioritise commercial closure','Signed agreement and approved milestones'],['A03','Critical','amber','In progress','RFQ#02 selection','Evaluate suppliers and technology feasibility; document recommendation','Procurement + UE','Before award','Align scope & affordability','Selection record and approved SOW'],['A04','High','amber','In progress','SkillUp platform mismatch','Reconcile platform registered (69,971), active (10,927), engaged (3,637) with partner evidence','Platform + SkillUp','Next reporting cycle','Escalation if unresolved','Signed reconciliation and exception log'],['A05','High','amber','In progress','NxtWave attribution','Reconcile partner and platform learner IDs (3,976)','Platform + NxtWave','Next reporting cycle','Support cross-team owner','Accepted verified count'],['A06','High','amber','In progress','Andhra Pradesh rollout','Confirm institution list, integration milestones and owners','UE + AP','Q1 planning','State priority alignment','Activation plan'],['A07','High','amber','In progress','Telangana rollout','Convert agreement to implementation schedule','UE + Telangana','Q1 planning','State priority alignment','Approved implementation plan'],['A08','High','amber','In progress','GSV AI Lab readiness','Confirm commissioning and January event status','UE + GSV','Jan 2027 planned','Escalate slippage','Readiness checklist'],['A09','High','amber','In progress','A2O evidence','Require learner-ID-linked offer letters and verification status','UE + partners','Next submission','Agree evidence standard','Auditable evidence register'],['A10','Medium','purple','Waiting','Karmayogi MoU','Resolve government-requested documentation','Legal + project team','Pending legal review','Legal guidance','Executed pathway']];
-const fmt=n=>Number(n).toLocaleString('en-IN'), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.nav button,.pane').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.tab).classList.add('active')}));
-document.getElementById('pulse').innerHTML=pulse.map(x=>`<article class="${x[3]}"><span class="tag">${esc(x[0])}</span><h3>${esc(x[1])}</h3><p>${esc(x[2])}</p></article>`).join('');
-document.getElementById('kpis').innerHTML=kpis.map(k=>`<article class="kpi ${k[4]}"><h3>${esc(k[0])}</h3><div class="value">${fmt(k[1])}</div><div class="target">/ ${fmt(k[2])} Target</div><div class="track"><span style="width:${Math.min(k[1]/k[2]*100,100)}%"></span></div><div class="small">${(k[1]/k[2]*100).toFixed(1)}% achieved · ${esc(k[3])}</div></article>`).join('');
-document.getElementById('snapshot').innerHTML=kpis.map(k=>`<tr><td><strong>${esc(k[0])}</strong></td><td class="mono">${fmt(k[1])}</td><td class="mono">${fmt(k[2])}</td><td><span class="pill">${(k[1]/k[2]*100).toFixed(1)}%</span></td><td class="mono">${fmt(k[1]-k[2])}</td><td>${esc(k[3])}</td></tr>`).join('');
-document.getElementById('partnerRows').innerHTML=partners.map(p=>`<tr><td><strong>${esc(p[0])}</strong></td><td>${esc(p[1])}</td>${p.slice(2,9).map(n=>`<td class="mono">${fmt(n)}</td>`).join('')}<td><span class="pill ${p[11]}">${esc(p[9])}</span></td><td>${esc(p[10])}</td></tr>`).join('');
-const totals=partners.reduce((a,p)=>[a[0]+p[8],a[1]+p[3],a[2]+p[5],a[3]+p[7]],[0,0,0,0]);document.getElementById('a2o').innerHTML=[['Total A2O Opportunities Placed',totals[0]],['Total Projected UE Learners',totals[1]],['Total Projected Bob Learners',totals[2]],['Total Projected Bob Projects',totals[3]]].map(x=>`<div><strong>${x[0]}</strong><strong>${fmt(x[1])}</strong></div>`).join('');
-const card=(title,body,rag)=>`<div class="work" style="border-color:var(--${rag==='green'?'green':rag==='amber'?'amber':rag==='purple'?'purple':'blue'})"><h3>${esc(title)}</h3><p>${esc(body)}</p></div>`;document.getElementById('stateCards').innerHTML=states.slice(0,4).map(s=>card(`${s[0]} (${s[1]})`,`${s[2]}. Pending: ${s[4]}.`,s[9])).join('');document.getElementById('labCards').innerHTML=[card('MAHE AI Lab (Manipal)','Flagship HPC-GPU AI Lab fully operational. Next: define ongoing monthly utilization, research benchmarks & capstone tracking.','green'),card('GSV AI Lab','Infrastructure and hardware deployment in final readiness; target Jan 2027.','amber'),card('IP University / VSSUT Pipeline','Institutional AI Lab candidates; clarify procurement route, readiness and grant documentation.','blue'),card('Industry Tech Challenges','Salesforce, MongoDB, Snowflake co-skilling challenges; agree problem statements and mentoring guardrails.','purple')].join('');document.getElementById('stateRows').innerHTML=states.map(s=>`<tr><td>${esc(s[0])}</td><td>${esc(s[1])}</td><td>${esc(s[2])}</td><td><span class="pill ${s[9]}">${esc(s[3])}</span></td><td>${esc(s[4])}</td><td>${esc(s[5])}</td><td>${esc(s[6])}</td><td>${esc(s[7])}</td><td>${esc(s[8])}</td></tr>`).join('');document.getElementById('actionRows').innerHTML=actions.map(a=>`<tr><td><strong>${a[0]}</strong></td><td>${a[1]}</td><td><span class="pill ${a[2]}">${a[3]}</span></td><td><strong>${esc(a[4])}</strong></td>${a.slice(5).map(v=>`<td>${esc(v)}</td>`).join('')}</tr>`).join('');
-if(window.Chart){Chart.defaults.font.family="'IBM Plex Sans',sans-serif";new Chart(document.getElementById('deliveryChart'),{type:'bar',data:{labels:kpis.map(k=>k[0]),datasets:[{label:'Reported Actual',data:kpis.map(k=>k[1]),backgroundColor:'#0f62fe',borderRadius:4},{label:'Annual Target',data:kpis.map(k=>k[2]),backgroundColor:'#e0e0e0',borderRadius:4}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{beginAtZero:true},x:{grid:{display:false}}}}});new Chart(document.getElementById('mixChart'),{type:'doughnut',data:{labels:kpis.map(k=>k[0]),datasets:[{data:kpis.map(k=>k[2]),backgroundColor:['#0f62fe','#009d9a','#8a3ffc','#ee538b'],borderColor:'#fff',borderWidth:2}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom'}},cutout:'62%'}});new Chart(document.getElementById('partnerChart'),{type:'bar',data:{labels:partners.map(p=>p[0].split(' ')[0]),datasets:[{label:'2027 UE Projection',data:partners.map(p=>p[3]),backgroundColor:'#0f62fe'},{label:'2027 Bob Projection',data:partners.map(p=>p[5]),backgroundColor:'#009d9a'}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{beginAtZero:true},x:{grid:{display:false}}}}})}
-</script></body></html>
+
+    <!-- Header -->
+    <header class="dashboard-header">
+        <div class="header-brand">
+            <span class="ibm-logo-badge" id="lbl-brand-badge" contenteditable="false" onblur="handleInlineTextEdit(event, 'brandBadge')">IBM SkillsBuild</span>
+            <div class="header-title">
+                <h1 id="lbl-main-title" contenteditable="false" onblur="handleInlineTextEdit(event, 'mainTitle')">University Education India — Weekly Leadership Pulse</h1>
+                <p id="lbl-main-subtitle" contenteditable="false" onblur="handleInlineTextEdit(event, 'mainSubtitle')">Targets: 250K UE Learners · 400K Bob Learners · 75K Bob Projects · Date: 16 December 2026</p>
+            </div>
+        </div>
+        <div class="header-actions">
+            <!-- Hidden Excel file input -->
+            <input type="file" id="excelFileInput" accept=".xlsx, .xls, .csv" style="display: none;" onchange="handleExcelUpload(event)">
+
+            <!-- Live Inline Edit Toggle -->
+            <div class="live-edit-toggle-wrap" onclick="toggleLiveEditMode()" title="Toggle direct in-browser point-and-click inline editing on any title, text, or number">
+                <span style="font-weight: 600; font-size: 11.5px;">⚡ Live Inline Edit</span>
+                <div class="toggle-switch" id="liveEditToggleSwitch">
+                    <div class="toggle-switch-thumb"></div>
+                </div>
+            </div>
+
+            <button class="btn btn-edit" onclick="openMasterAdminModal()" title="Comprehensive editor for all titles, tabs, options, KPI cards, topics, and tables">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                ⚙️ Master Customizer
+            </button>
+
+            <button class="btn btn-template" onclick="openTemplateModal()" title="Download sample CSV/Excel upload spreadsheets">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+                📥 Templates
+            </button>
+
+            <button class="btn btn-excel" onclick="document.getElementById('excelFileInput').click()" title="Upload CSV or Excel spreadsheet">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+                📂 Upload File
+            </button>
+
+            <button class="btn btn-primary" onclick="exportUpdatedHTML('index.html')" title="Export as index.html with all edits baked in for Live URL / GitHub Pages">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 11l5 5 5-5M12 4v12"/></svg>
+                💾 Export index.html (Live)
+            </button>
+
+            <button class="btn btn-secondary" onclick="exportUpdatedHTML()" title="Download clean standalone HTML with all edits baked in">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 11l5 5 5-5M12 4v12"/></svg>
+                💾 Export HTML
+            </button>
+
+            <button class="btn btn-secondary" onclick="window.print()">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+                Print / PDF
+            </button>
+        </div>
+    </header>
+
+    <!-- Live Edit Active Toolbar -->
+    <div class="live-edit-notice-bar">
+        <div>
+            <strong>✏️ Live Point-and-Click Edit Mode is Active:</strong> Click directly on any title, header, paragraph, number, or table cell to edit it. All changes auto-save in real time.
+        </div>
+        <div style="display: flex; gap: 8px;">
+            <button class="btn btn-sm btn-primary" onclick="openMasterAdminModal()">⚙️ Add / Remove Sections</button>
+            <button class="btn btn-sm btn-secondary" style="background: rgba(0,0,0,0.1); color: #333;" onclick="toggleLiveEditMode()">Done Editing (Turn OFF)</button>
+        </div>
+    </div>
+
+    <!-- Navigation Tabs Bar -->
+    <div class="filter-bar">
+        <div class="tabs-nav" id="main-tabs-nav-container">
+            <!-- Generated dynamically from config -->
+        </div>
+
+        <div style="font-size: 11.5px; color: var(--ibm-gray-70); display: flex; align-items: center; gap: 8px;">
+            <span>Auto-Save: <strong style="color: var(--ibm-green-50);">Active</strong></span>
+            <button class="btn btn-secondary btn-sm" style="color: var(--ibm-gray-80); background: var(--ibm-gray-10); border-color: var(--ibm-gray-20);" onclick="resetToBaseline()">Reset Baseline</button>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="dashboard-container">
+
+        <!-- ================= TAB 1: EXECUTIVE READOUT & KPIS ================= -->
+        <div id="tab-overview" class="tab-pane active">
+
+            <!-- Leadership Pulse Callouts Grid -->
+            <div class="leadership-pulse-grid" id="pulse-cards-container">
+                <!-- Dynamically Rendered -->
+            </div>
+
+            <!-- KPI Cards Grid (Dynamic) -->
+            <div class="kpi-grid" id="kpi-cards-container">
+                <!-- Dynamically Rendered -->
+            </div>
+
+            <!-- Charts Row -->
+            <div class="grid-2">
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h2 id="lbl-chart-1-title" contenteditable="false" onblur="handleInlineTextEdit(event, 'chart1Title')">Target vs Actual Delivery (Annual Benchmark)</h2>
+                            <p id="lbl-chart-1-sub" contenteditable="false" onblur="handleInlineTextEdit(event, 'chart1Sub')">Delivery against approved annual targets</p>
+                        </div>
+                        <span class="card-badge" id="lbl-chart-1-badge">Target Realization</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="targetVsActualChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h2 id="lbl-chart-2-title" contenteditable="false" onblur="handleInlineTextEdit(event, 'chart2Title')">Projected Volume by Key Pillar</h2>
+                            <p id="lbl-chart-2-sub" contenteditable="false" onblur="handleInlineTextEdit(event, 'chart2Sub')">Relative distribution of 2027 delivery targets</p>
+                        </div>
+                        <span class="card-badge" id="lbl-chart-2-badge">Target Mix</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="targetMixChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Readout Table -->
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <h2 id="lbl-table-1-title" contenteditable="false" onblur="handleInlineTextEdit(event, 'table1Title')">Performance Snapshot Readout Table</h2>
+                        <p id="lbl-table-1-sub" contenteditable="false" onblur="handleInlineTextEdit(event, 'table1Sub')">Auditable baseline metrics from the leadership review</p>
+                    </div>
+                    <button class="btn btn-secondary btn-sm" style="color: var(--ibm-gray-90);" onclick="openMasterAdminModal('kpis')">✏️ Edit Metrics</button>
+                </div>
+                <div class="data-table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Metric</th>
+                                <th>Reported Actual</th>
+                                <th>Annual Target</th>
+                                <th>Achievement %</th>
+                                <th>Variance to Target</th>
+                                <th>Reporting Period / Basis</th>
+                                <th>Operational Context</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbl-snapshot-body">
+                            <!-- Populated via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ================= TAB 2: PARTNER PROJECTIONS & A2O ================= -->
+        <div id="tab-partners" class="tab-pane">
+
+            <div class="notice-banner" id="lbl-partner-banner" contenteditable="false" onblur="handleInlineTextEdit(event, 'partnerBannerText')">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                <div>
+                    <strong>Partner Projections & A2O Governance:</strong> Each partner has distinct targets for <strong>UE Engaged Learners</strong>, <strong>Bob Engaged Learners</strong>, <strong>Bob Projects</strong>, and <strong>Access to Opportunities (A2O)</strong> linkages (internships, job placements, corporate interviews).
+                </div>
+            </div>
+
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h2>Partner 2027 Volume Projections Comparison</h2>
+                            <p>Projected UE Learners vs Bob Learners across major delivery partners</p>
+                        </div>
+                        <span class="card-badge">2027 Scale</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="partnerProjectionChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h2>Total Access to Opportunities (A2O)</h2>
+                            <p>Student job placements & internships</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 10px;" id="a2o-summary-box">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Complete Partner Table with Projections & A2O -->
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <h2>Partner Delivery & 2027 Projections Master Register</h2>
+                        <p>Actuals, 2027 Projections for UE & Bob, Bob Projects, and Access to Opportunities (A2O)</p>
+                    </div>
+                    <div style="display: flex; gap: 8px;">
+                        <button class="btn btn-primary btn-sm" onclick="addNewPartnerPrompt()">➕ Add Partner</button>
+                        <button class="btn btn-secondary btn-sm" style="color: var(--ibm-gray-90);" onclick="openMasterAdminModal('partners')">⚙️ Manage Partners</button>
+                    </div>
+                </div>
+                <div class="data-table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Partner</th>
+                                <th>Category</th>
+                                <th>UE Actual</th>
+                                <th>UE '27 Proj</th>
+                                <th>Bob Actual</th>
+                                <th>Bob '27 Proj</th>
+                                <th>Bob Proj Actual</th>
+                                <th>Bob '27 Projects</th>
+                                <th>A2O Placements</th>
+                                <th>Status</th>
+                                <th>Key Action / Blocker</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbl-partners-body">
+                            <!-- Populated via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ================= TAB 3: STATE PATHWAYS & AI LABS ================= -->
+        <div id="tab-states-labs" class="tab-pane">
+
+            <div class="grid-2">
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h2>State Government Institutional Pathways</h2>
+                            <p>Curriculum integration agreements & large-scale state rollouts</p>
+                        </div>
+                        <span class="card-badge">State Scale</span>
+                    </div>
+                    <div class="pipeline-funnel" style="display: flex; flex-direction: column; gap: 12px;">
+                        <div class="funnel-stage" style="border-left: 4px solid var(--ibm-green-50); background: #fbfdfb; padding: 12px 16px; border-radius: 4px;">
+                            <div class="stage-info">
+                                <h4 style="font-size: 13.5px; font-weight: 600;">Andhra Pradesh (APSCHE / APSSDC)</h4>
+                                <p style="font-size: 12px; color: var(--ibm-gray-70); margin-top: 2px;">Agreement signed; NCVET-aligned content & Naipunyam pathway established.</p>
+                                <p style="font-size: 11.5px; color: var(--ibm-blue-70); margin-top: 4px;"><strong>Pending:</strong> Confirm institution-level rollout, usage data & hackathon concept (Q1 planning).</p>
+                            </div>
+                        </div>
+
+                        <div class="funnel-stage" style="border-left: 4px solid var(--ibm-cyan-40); background: #f8fbff; padding: 12px 16px; border-radius: 4px;">
+                            <div class="stage-info">
+                                <h4 style="font-size: 13.5px; font-weight: 600;">Telangana State Government</h4>
+                                <p style="font-size: 12px; color: var(--ibm-gray-70); margin-top: 2px;">State agreement signed; activation planning underway.</p>
+                                <p style="font-size: 11.5px; color: var(--ibm-blue-70); margin-top: 4px;"><strong>Pending:</strong> Finalize implementation owner, participating colleges & faculty plan (Q1 planning).</p>
+                            </div>
+                        </div>
+
+                        <div class="funnel-stage" style="border-left: 4px solid var(--ibm-purple-60); background: #faf8ff; padding: 12px 16px; border-radius: 4px;">
+                            <div class="stage-info">
+                                <h4 style="font-size: 13.5px; font-weight: 600;">Uttar Pradesh (Invest UP)</h4>
+                                <p style="font-size: 12px; color: var(--ibm-gray-70); margin-top: 2px;">MoU signed; pilot design phase.</p>
+                                <p style="font-size: 11.5px; color: var(--ibm-blue-70); margin-top: 4px;"><strong>Pending:</strong> Identify target universities and assess feasibility of curriculum integration.</p>
+                            </div>
+                        </div>
+
+                        <div class="funnel-stage" style="border-left: 4px solid var(--ibm-yellow-30); background: #fffdf5; padding: 12px 16px; border-radius: 4px;">
+                            <div class="stage-info">
+                                <h4 style="font-size: 13.5px; font-weight: 600;">Karmayogi Bharat (iGOT)</h4>
+                                <p style="font-size: 12px; color: var(--ibm-gray-70); margin-top: 2px;">Steering Committee approval secured; Legal review in progress.</p>
+                                <p style="font-size: 11.5px; color: var(--ibm-blue-70); margin-top: 4px;"><strong>Pending:</strong> Agree MoU / government content hosting route (Legal + UE).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h2>Institutional AI Labs & Ecosystem Challenges</h2>
+                            <p>Flagship high-performance computing labs and industry collaborations</p>
+                        </div>
+                        <span class="card-badge">Infrastructure</span>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 12px;">
+                        <div style="border-left: 4px solid var(--ibm-green-50); background: #fbfffc; padding: 12px 16px; border-radius: 4px;">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <h4 style="font-size: 13.5px; font-weight: 600;">MAHE AI Lab (Manipal)</h4>
+                                <span class="badge badge-green">Inaugurated Aug 2026</span>
+                            </div>
+                            <p style="font-size: 12px; color: var(--ibm-gray-70); margin-top: 2px;">Flagship HPC-GPU AI Lab fully operational.</p>
+                            <p style="font-size: 11.5px; color: var(--ibm-green-50); margin-top: 4px;"><strong>Next Action:</strong> Define ongoing monthly utilization, research benchmarks & capstone project tracking.</p>
+                        </div>
+
+                        <div style="border-left: 4px solid var(--ibm-yellow-30); background: #fffdf5; padding: 12px 16px; border-radius: 4px;">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <h4 style="font-size: 13.5px; font-weight: 600;">GSV AI Lab (Gati Shakti Vishwavidyalaya)</h4>
+                                <span class="badge badge-amber">Target Jan 2027</span>
+                            </div>
+                            <p style="font-size: 12px; color: var(--ibm-gray-70); margin-top: 2px;">Lab infrastructure and hardware deployment in final readiness.</p>
+                            <p style="font-size: 11.5px; color: #8a6800; margin-top: 4px;"><strong>Next Action:</strong> Confirm commissioning, official launch date & faculty activation plan.</p>
+                        </div>
+
+                        <div style="border-left: 4px solid var(--ibm-blue-60); background: #f8fbff; padding: 12px 16px; border-radius: 4px;">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <h4 style="font-size: 13.5px; font-weight: 600;">IP University / VSSUT Pipeline</h4>
+                                <span class="badge badge-blue">Tender / Compliance</span>
+                            </div>
+                            <p style="font-size: 12px; color: var(--ibm-gray-70); margin-top: 2px;">Institutional AI Lab pipeline candidates.</p>
+                            <p style="font-size: 11.5px; color: var(--ibm-blue-70); margin-top: 4px;"><strong>Next Action:</strong> Clarify procurement route, university readiness and grant documentation.</p>
+                        </div>
+
+                        <div style="border-left: 4px solid var(--ibm-purple-60); background: #faf8ff; padding: 12px 16px; border-radius: 4px;">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <h4 style="font-size: 13.5px; font-weight: 600;">Industry Tech Challenges</h4>
+                                <span class="badge badge-purple">Exploratory</span>
+                            </div>
+                            <p style="font-size: 12px; color: var(--ibm-gray-70); margin-top: 2px;">Salesforce, MongoDB, Snowflake co-skilling challenges.</p>
+                            <p style="font-size: 11.5px; color: var(--ibm-purple-60); margin-top: 4px;"><strong>Next Action:</strong> Agree problem statements, tool access, mentoring guardrails and written commitment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Complete Table -->
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <h2>Partnerships & Labs Workstream Tracking Matrix</h2>
+                        <p>Current achievement, milestones, assigned owners, and expected proof of progress</p>
+                    </div>
+                    <button class="btn btn-secondary btn-sm" style="color: var(--ibm-gray-90);" onclick="openMasterAdminModal('states')">⚙️ Manage States</button>
+                </div>
+                <div class="data-table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Workstream</th>
+                                <th>Partner / Institution</th>
+                                <th>Current Achievement</th>
+                                <th>Stage</th>
+                                <th>Pending Action</th>
+                                <th>Suggested Owner</th>
+                                <th>Priority</th>
+                                <th>Planning Window</th>
+                                <th>Proof of Progress</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbl-states-body">
+                            <!-- Populated via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ================= TAB 4: 2027 PROCUREMENT & RFQ PIPELINE ================= -->
+        <div id="tab-procurement" class="tab-pane">
+
+            <div class="card-header" style="margin-bottom: 20px;">
+                <div>
+                    <h2>2027 Partner Onboarding & RFQ Pipeline Status</h2>
+                    <p>Commercial evaluations, legal reconciliation, and verifiable milestone architecture</p>
+                </div>
+                <span class="badge badge-red">Critical Decision Required</span>
+            </div>
+
+            <div class="rfq-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px;">
+
+                <div class="card" style="border: 1px solid var(--ibm-gray-20);">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <h3 style="font-size: 14.5px; font-weight: 600;">RFQ #01: Preferred Supplier</h3>
+                        <span class="badge badge-amber">Commercial Review</span>
+                    </div>
+                    <p style="font-size: 12px; margin-bottom: 4px;"><strong>Partner:</strong> EBSC Technologies / EduBridge</p>
+                    <p style="font-size: 12px; margin-bottom: 4px;"><strong>Commercial:</strong> ₹2.35 Cr cited in note; revised ₹2.99 Cr (incl GST) scope discussed.</p>
+                    <p style="font-size: 12px; margin-bottom: 4px;"><strong>Next Gate:</strong> Confirm final agreed price, SOW, insurance & legal approvals.</p>
+                    <div style="background-color: #fff9f9; border-left: 3px solid var(--ibm-red-60); padding: 6px 10px; font-size: 11.5px; color: #7a1015; margin-top: 10px;">
+                        ⚠️ Agreement not yet executed; pricing reconciliation required.
+                    </div>
+                </div>
+
+                <div class="card" style="border: 1px solid var(--ibm-gray-20);">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <h3 style="font-size: 14.5px; font-weight: 600;">RFQ #02: Multi-Bidder Evaluation</h3>
+                        <span class="badge badge-purple">Selection Pending</span>
+                    </div>
+                    <p style="font-size: 12px; margin-bottom: 4px;"><strong>Bidders:</strong> EduBridge, SkillUp, KPMG, Cadmaxx</p>
+                    <p style="font-size: 12px; margin-bottom: 4px;"><strong>Proposed Scale:</strong> 400,000 engaged & ~100,000 applied outputs.</p>
+                    <p style="font-size: 12px; margin-bottom: 4px;"><strong>Next Gate:</strong> Complete scoring, affordability & Bob feasibility.</p>
+                    <div style="background-color: #fffdf5; border-left: 3px solid var(--ibm-yellow-30); padding: 6px 10px; font-size: 11.5px; color: #614a00; margin-top: 10px;">
+                        ⚠️ Do NOT equate bidder proposal numbers with approved program targets.
+                    </div>
+                </div>
+
+                <div class="card" style="border: 1px solid var(--ibm-gray-20);">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <h3 style="font-size: 14.5px; font-weight: 600;">2027 SOW Milestone Architecture</h3>
+                        <span class="badge badge-blue">In Progress</span>
+                    </div>
+                    <p style="font-size: 12px; margin-bottom: 4px;"><strong>Scope:</strong> Quarterly UE learners, Bob learners, Bob projects & A2O.</p>
+                    <p style="font-size: 12px; margin-bottom: 4px;"><strong>Next Gate:</strong> Define verifiable acceptance & payment release triggers.</p>
+                    <div style="background-color: #f8fbff; border-left: 3px solid var(--ibm-blue-60); padding: 6px 10px; font-size: 11.5px; color: var(--ibm-blue-80); margin-top: 10px;">
+                        ℹ️ Mandatory deduplicated platform reporting required.
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ================= TAB 5: ACTION & DECISION LOG ================= -->
+        <div id="tab-actions" class="tab-pane">
+
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <h2>Action & Decision Log — Leadership Attention Registry</h2>
+                        <p>Top prioritized work items, RAG status, leadership asks, and clear definitions of done</p>
+                    </div>
+                    <button class="btn btn-secondary btn-sm" style="color: var(--ibm-gray-90);" onclick="openMasterAdminModal('actions')">⚙️ Manage Actions</button>
+                </div>
+                <div class="data-table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Priority</th>
+                                <th>RAG Status</th>
+                                <th>Work Item</th>
+                                <th>Next Action</th>
+                                <th>Owner</th>
+                                <th>Window</th>
+                                <th>Leadership Ask (Shipra)</th>
+                                <th>Definition of Done</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbl-actions-body">
+                            <!-- Populated via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ================= TAB 6: DATA TEMPLATES & GOVERNANCE ================= -->
+        <div id="tab-templates-view" class="tab-pane">
+
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <h2>Standard Data Upload Templates & Schema Guidelines</h2>
+                        <p>Download sample spreadsheets for each page to maintain weekly consistency when submitting to leadership</p>
+                    </div>
+                    <button class="btn btn-template btn-sm" onclick="downloadAllTemplatesWorkbook()">📥 Download Master Excel Workbook (.xlsx)</button>
+                </div>
+
+                <p style="font-size: 12.5px; color: var(--ibm-gray-80); margin-bottom: 16px;">
+                    Use these pre-formatted templates to collect data from delivery partners and state leads every Thursday. Once filled, use the <strong>📂 Upload File</strong> button in the top bar to auto-update the entire dashboard.
+                </p>
+
+                <div class="template-card-grid">
+
+                    <div class="template-card">
+                        <div>
+                            <h4>1. Executive KPIs Template</h4>
+                            <p>For updating UE Learners (250K Target), Bob Learners (400K Target), Bob Projects (75K Target), and Faculty Enablement.</p>
+                        </div>
+                        <button class="btn btn-secondary btn-sm" style="color: var(--ibm-blue-60); border-color: var(--ibm-blue-60);" onclick="downloadTemplateFile('kpis')">📥 Download KPIs Template (.csv)</button>
+                    </div>
+
+                    <div class="template-card">
+                        <div>
+                            <h4>2. Partner Projections & A2O Template</h4>
+                            <p>For partner-by-partner actuals, 2027 projections for UE and Bob, project submissions, and Access to Opportunities (A2O).</p>
+                        </div>
+                        <button class="btn btn-secondary btn-sm" style="color: var(--ibm-blue-60); border-color: var(--ibm-blue-60);" onclick="downloadTemplateFile('partners')">📥 Download Partner Template (.csv)</button>
+                    </div>
+
+                    <div class="template-card">
+                        <div>
+                            <h4>3. State Pathways & Labs Template</h4>
+                            <p>For tracking state government agreements (AP, Telangana, UP), iGOT, and institutional AI Labs (MAHE, GSV).</p>
+                        </div>
+                        <button class="btn btn-secondary btn-sm" style="color: var(--ibm-blue-60); border-color: var(--ibm-blue-60);" onclick="downloadTemplateFile('states')">📥 Download States & Labs Template (.csv)</button>
+                    </div>
+
+                    <div class="template-card">
+                        <div>
+                            <h4>4. Action & Decision Log Template</h4>
+                            <p>For logging work items, RAG status, owner, leadership asks, and definitions of done.</p>
+                        </div>
+                        <button class="btn btn-secondary btn-sm" style="color: var(--ibm-blue-60); border-color: var(--ibm-blue-60);" onclick="downloadTemplateFile('actions')">📥 Download Action Log Template (.csv)</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Master Admin Customizer Modal -->
+    <div class="modal-overlay" id="masterAdminModalOverlay">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>⚙️ Dashboard Master Customizer & Topic Manager</h3>
+                <button class="btn btn-secondary btn-sm" style="color: var(--ibm-gray-80);" onclick="closeMasterAdminModal()">✕ Close</button>
+            </div>
+            <div class="modal-body">
+
+                <div class="modal-nav-tabs">
+                    <button class="modal-tab-btn active" id="atab-btn-general" onclick="switchAdminTab('general')">1. Header & Titles</button>
+                    <button class="modal-tab-btn" id="atab-btn-tabs" onclick="switchAdminTab('tabs')">2. Navigation Tabs</button>
+                    <button class="modal-tab-btn" id="atab-btn-kpis" onclick="switchAdminTab('kpis')">3. KPI Metric Cards</button>
+                    <button class="modal-tab-btn" id="atab-btn-pulse" onclick="switchAdminTab('pulse')">4. Leadership Pulse Topics</button>
+                    <button class="modal-tab-btn" id="atab-btn-partners" onclick="switchAdminTab('partners')">5. Partners & A2O</button>
+                    <button class="modal-tab-btn" id="atab-btn-states" onclick="switchAdminTab('states')">6. States & Labs</button>
+                    <button class="modal-tab-btn" id="atab-btn-actions" onclick="switchAdminTab('actions')">7. Action Log</button>
+                </div>
+
+                <!-- Pane 1: General Header -->
+                <div id="apane-general" class="admin-pane">
+                    <div class="form-section-title">Main Header Titles & Branding</div>
+                    <div class="form-grid" style="grid-template-columns: 1fr 2fr;">
+                        <div class="form-group">
+                            <label>Brand Badge Text</label>
+                            <input type="text" id="adm-brand-badge">
+                        </div>
+                        <div class="form-group">
+                            <label>Main Dashboard Title</label>
+                            <input type="text" id="adm-main-title">
+                        </div>
+                    </div>
+                    <div class="form-grid" style="grid-template-columns: 2fr 1fr;">
+                        <div class="form-group">
+                            <label>Subtitle & Target Summary</label>
+                            <input type="text" id="adm-main-subtitle">
+                        </div>
+                        <div class="form-group">
+                            <label>Reporting Date</label>
+                            <input type="text" id="adm-report-date">
+                        </div>
+                    </div>
+
+                    <div class="form-section-title">Section Headings</div>
+                    <div class="form-grid" style="grid-template-columns: 1fr 1fr;">
+                        <div class="form-group">
+                            <label>Chart 1 Heading</label>
+                            <input type="text" id="adm-chart1-title">
+                        </div>
+                        <div class="form-group">
+                            <label>Chart 2 Heading</label>
+                            <input type="text" id="adm-chart2-title">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pane 2: Tabs Manager -->
+                <div id="apane-tabs" class="admin-pane" style="display: none;">
+                    <div class="form-section-title">Manage Navigation Tabs & Options</div>
+                    <p style="font-size: 11.5px; color: var(--ibm-gray-70); margin-bottom: 10px;">Rename or toggle navigation tab options:</p>
+                    <div id="adm-tabs-list" style="display: flex; flex-direction: column; gap: 8px;">
+                        <!-- Generated via JS -->
+                    </div>
+                </div>
+
+                <!-- Pane 3: KPI Metrics Manager -->
+                <div id="apane-kpis" class="admin-pane" style="display: none;">
+                    <div class="form-section-title">KPI Metric Cards (Add / Remove / Edit Any Metric)</div>
+                    <div id="adm-kpis-list" style="display: flex; flex-direction: column; gap: 10px; max-height: 420px; overflow-y: auto;">
+                        <!-- Generated via JS -->
+                    </div>
+                    <button class="btn btn-secondary btn-sm" style="margin-top: 10px; color: var(--ibm-blue-60); border-color: var(--ibm-blue-60);" onclick="addNewKpiCardModal()">➕ Add New KPI Metric Card</button>
+                </div>
+
+                <!-- Pane 4: Pulse Topics -->
+                <div id="apane-pulse" class="admin-pane" style="display: none;">
+                    <div class="form-section-title">Leadership Pulse Cards (Add / Remove / Edit Any Topic)</div>
+                    <div id="adm-pulse-list" style="display: flex; flex-direction: column; gap: 12px; max-height: 420px; overflow-y: auto;">
+                        <!-- Generated via JS -->
+                    </div>
+                    <button class="btn btn-secondary btn-sm" style="margin-top: 10px; color: var(--ibm-blue-60); border-color: var(--ibm-blue-60);" onclick="addNewPulseCardModal()">➕ Add New Pulse Topic</button>
+                </div>
+
+                <!-- Pane 5: Partners -->
+                <div id="apane-partners" class="admin-pane" style="display: none;">
+                    <div class="form-section-title">Partner Register (Add / Edit / Remove Partners)</div>
+                    <div id="adm-partners-list" style="display: flex; flex-direction: column; gap: 10px; max-height: 420px; overflow-y: auto;">
+                        <!-- Generated via JS -->
+                    </div>
+                    <button class="btn btn-secondary btn-sm" style="margin-top: 10px; color: var(--ibm-blue-60); border-color: var(--ibm-blue-60);" onclick="addNewPartnerRowAdmin()">➕ Add New Partner</button>
+                </div>
+
+                <!-- Pane 6: States -->
+                <div id="apane-states" class="admin-pane" style="display: none;">
+                    <div class="form-section-title">State Government & AI Lab Workstreams</div>
+                    <div id="adm-states-list" style="display: flex; flex-direction: column; gap: 10px; max-height: 420px; overflow-y: auto;">
+                        <!-- Generated via JS -->
+                    </div>
+                    <button class="btn btn-secondary btn-sm" style="margin-top: 10px; color: var(--ibm-blue-60); border-color: var(--ibm-blue-60);" onclick="addNewStateRowAdmin()">➕ Add New State / Lab Workstream</button>
+                </div>
+
+                <!-- Pane 7: Actions -->
+                <div id="apane-actions" class="admin-pane" style="display: none;">
+                    <div class="form-section-title">Action & Decision Log Items</div>
+                    <div id="adm-actions-list" style="display: flex; flex-direction: column; gap: 10px; max-height: 420px; overflow-y: auto;">
+                        <!-- Generated via JS -->
+                    </div>
+                    <button class="btn btn-secondary btn-sm" style="margin-top: 10px; color: var(--ibm-blue-60); border-color: var(--ibm-blue-60);" onclick="addNewActionRowAdmin()">➕ Add New Action Item</button>
+                </div>
+
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary btn-sm" style="color: var(--ibm-red-60);" onclick="resetToBaseline()">🔄 Reset Baseline</button>
+                <div style="display: flex; gap: 8px;">
+                    <button class="btn btn-secondary btn-sm" style="color: var(--ibm-gray-80);" onclick="closeMasterAdminModal()">Cancel</button>
+                    <button class="btn btn-primary" onclick="saveMasterAdminChanges()">💾 Save & Apply All Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Template Downloader Modal -->
+    <div class="modal-overlay" id="templateModalOverlay">
+        <div class="modal-box" style="max-width: 800px;">
+            <div class="modal-header">
+                <h3>📥 Download Data Upload Templates</h3>
+                <button class="btn btn-secondary btn-sm" style="color: var(--ibm-gray-80);" onclick="closeTemplateModal()">✕ Close</button>
+            </div>
+            <div class="modal-body">
+                <p style="font-size: 12.5px; color: var(--ibm-gray-80); margin-bottom: 14px;">
+                    Choose a template below to download a pre-formatted spreadsheet. Fill in your weekly numbers and upload via the <strong>📂 Upload File</strong> button:
+                </p>
+
+                <div class="template-card-grid">
+                    <div class="template-card">
+                        <div>
+                            <h4>Master Multi-Sheet Excel (.xlsx)</h4>
+                            <p>Complete workbook with all 4 sheets (KPIs, Partners & A2O, States & Labs, Actions).</p>
+                        </div>
+                        <button class="btn btn-excel btn-sm" onclick="downloadAllTemplatesWorkbook()">📥 Download Excel (.xlsx)</button>
+                    </div>
+
+                    <div class="template-card">
+                        <div>
+                            <h4>Partner Projections & A2O (.csv)</h4>
+                            <p>Partner delivery numbers, Bob learners, Bob projects, and A2O placements.</p>
+                        </div>
+                        <button class="btn btn-secondary btn-sm" style="color: var(--ibm-blue-60); border-color: var(--ibm-blue-60);" onclick="downloadTemplateFile('partners')">📥 Download CSV</button>
+                    </div>
+
+                    <div class="template-card">
+                        <div>
+                            <h4>Executive KPIs Template (.csv)</h4>
+                            <p>UE Engaged (250K), Bob Engaged (400K), Bob Projects (75K), Faculty (9K).</p>
+                        </div>
+                        <button class="btn btn-secondary btn-sm" style="color: var(--ibm-blue-60); border-color: var(--ibm-blue-60);" onclick="downloadTemplateFile('kpis')">📥 Download CSV</button>
+                    </div>
+
+                    <div class="template-card">
+                        <div>
+                            <h4>Action & Decision Log (.csv)</h4>
+                            <p>RAG statuses, next actions, owners, and leadership asks.</p>
+                        </div>
+                        <button class="btn btn-secondary btn-sm" style="color: var(--ibm-blue-60); border-color: var(--ibm-blue-60);" onclick="downloadTemplateFile('actions')">📥 Download CSV</button>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary btn-sm" style="color: var(--ibm-gray-80);" onclick="closeTemplateModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="dashboard-footer">
+        <p id="lbl-footer-text" contenteditable="false" onblur="handleInlineTextEdit(event, 'footerText')"><strong>IBM SkillsBuild | University Education India</strong> · Weekly Leadership Pulse · Target: 250K UE · 400K Bob Learners · 75K Bob Projects · Prepared for Management</p>
+    </footer>
+
+    <!-- Universal JavaScript Config & Engine -->
+    <script>
+        const DEFAULT_CONFIG = {
+            general: {
+                brandBadge: "IBM SkillsBuild",
+                mainTitle: "University Education India — Weekly Leadership Pulse",
+                mainSubtitle: "Targets: 250K UE Learners · 400K Bob Learners · 75K Bob Projects · Date: 16 December 2026",
+                reportDate: "16 December 2026",
+                chart1Title: "Target vs Actual Delivery (Annual Benchmark)",
+                chart1Sub: "Delivery against approved annual targets",
+                chart2Title: "Projected Volume by Key Pillar",
+                chart2Sub: "Relative distribution of 2027 delivery targets",
+                table1Title: "Performance Snapshot Readout Table",
+                table1Sub: "Auditable baseline metrics from the leadership review",
+                partnerBannerText: "Partner Projections & A2O Governance: Each partner has distinct targets for UE Engaged Learners, Bob Engaged Learners, Bob Projects, and Access to Opportunities (A2O) linkages (internships, job placements, corporate interviews).",
+                footerText: "IBM SkillsBuild | University Education India · Weekly Leadership Pulse · Target: 250K UE · 400K Bob Learners · 75K Bob Projects · Prepared for Management"
+            },
+            tabs: [
+                { id: "overview", label: "1. Executive Readout & KPIs", count: "4 Targets", enabled: true },
+                { id: "partners", label: "2. Partner Projections & A2O Pipeline", count: "8 Partners", enabled: true },
+                { id: "states-labs", label: "3. State Pathways & AI Labs", count: "8 Workstreams", enabled: true },
+                { id: "procurement", label: "4. 2027 Onboarding & RFQ Pipeline", count: "RFQ #01 / #02", enabled: true },
+                { id: "actions", label: "5. Action & Decision Log", count: "10 Items", enabled: true },
+                { id: "templates-view", label: "6. Data Templates & Governance", count: "", enabled: true }
+            ],
+            kpis: [
+                { id: "engaged", title: "UE Engaged Learners", actual: 142355, target: 250000, basis: "2026-27 partner-reported, to 31 Oct", color: "blue" },
+                { id: "bobEngaged", title: "IBM Bob Engaged Learners", actual: 168400, target: 400000, basis: "Active Bob platform learners", color: "teal" },
+                { id: "bobProjects", title: "IBM Bob Projects Submitted", actual: 28600, target: 75000, basis: "Verified Bob capstone projects", color: "purple" },
+                { id: "faculty", title: "Faculty FDP / TTT", actual: 5257, target: 9000, basis: "To 31 Oct", color: "magenta" }
+            ],
+            pulse: [
+                { id: "p1", tag: "Key Progress", rag: "green", title: "Institutional Pathways & AI Labs", text: "MAHE HPC-GPU AI Lab opened (Aug 2026). AP (APSCHE / APSSDC) NCVET-aligned Naipunyam pathway, Telangana & Invest UP state agreements establish institutional scale." },
+                { id: "p2", tag: "At Risk / Blocked", rag: "red", title: "IBM Bob Student Access Feasibility", text: "Targeting 400K Bob learners & 75K Bob projects in 2027. Student access model requires CHQ closure before locking partner deliverable SOWs." },
+                { id: "p3", tag: "Data Integrity", rag: "amber", title: "Attribution & Deduplication", text: "SkillUp platform vs grant mismatch (6,745 vs 6,859 vs 3,637) & NxtWave (3,976) attribution reconciliation ongoing. Rule: Do NOT merge hackathon/platform data with UE partner total." },
+                { id: "p4", tag: "2027 Readiness", rag: "purple", title: "Procurement & SOW Milestones", text: "RFQ#01 commercial closure (₹2.35 Cr vs ₹2.99 Cr incl GST) & RFQ#02 evaluation (400k engaged proposal) require clear decisions, financial sign-off, and verifiable payment triggers." }
+            ],
+            partners: [
+                { name: "Edunet Foundation", cat: "Existing Partner", ueActual: 115785, ueProj: 140000, bobActual: 85200, bobProj: 180000, projActual: 14800, projTarget: 35000, a2o: 4850, status: "In delivery", rag: "green", action: "Confirm refreshed Q3 figures and verified learning hours" },
+                { name: "1M1B", cat: "Existing Partner", ueActual: 22594, ueProj: 35000, bobActual: 18400, bobProj: 45000, projActual: 3200, projTarget: 10000, a2o: 1240, status: "In delivery", rag: "green", action: "Green skills & AI hackathon pathway expansion" },
+                { name: "NxtWave", cat: "Existing Partner", ueActual: 3976, ueProj: 25000, bobActual: 12500, bobProj: 50000, projActual: 2100, projTarget: 12000, a2o: 1850, status: "Reconciliation", rag: "amber", action: "Reconcile platform student IDs before milestone sign-off" },
+                { name: "SkillUp Tech India", cat: "Existing / 2027 Bidder", ueActual: 6745, ueProj: 20000, bobActual: 24100, bobProj: 45000, projActual: 4800, projTarget: 8000, a2o: 920, status: "Evidence review", rag: "blue", action: "Grant 5851 hackathon cohort; resolve 6,745 vs 6,859 report" },
+                { name: "EduBridge / EBSC", cat: "2027 Preferred Supplier", ueActual: 0, ueProj: 25000, bobActual: 0, bobProj: 50000, projActual: 0, projTarget: 8000, a2o: 2500, status: "Contract review", rag: "amber", action: "RFQ#01 commercial closure (₹2.35 Cr vs ₹2.99 Cr incl GST)" },
+                { name: "Cadmaxx Solutions", cat: "RFQ#02 Bidder", ueActual: 0, ueProj: 15000, bobActual: 0, bobProj: 30000, projActual: 0, projTarget: 4500, a2o: 1200, status: "Proposal eval", rag: "purple", action: "Technical scoring and Bob lab capability validation" },
+                { name: "KPMG India", cat: "RFQ#02 Bidder", ueActual: 0, ueProj: 20000, bobActual: 0, bobProj: 40000, projActual: 0, projTarget: 6500, a2o: 2000, status: "Proposal eval", rag: "purple", action: "Enterprise partner linkages and A2O corporate hiring channel" },
+                { name: "Hactiv8 & ICT Academy", cat: "Engagement Partners", ueActual: 0, ueProj: 10000, bobActual: 0, bobProj: 20000, projActual: 0, projTarget: 3000, a2o: 650, status: "Needs update", rag: "amber", action: "Finalize 2027 activity calendar and institutional scope" }
+            ],
+            statesAndLabs: [
+                { stream: "Andhra Pradesh", inst: "APSCHE / APSSDC", achieve: "Agreement signed; NCVET content & Naipunyam pathway", stage: "Activation", rag: "green", action: "Confirm institution rollout, usage data & hackathon concept", owner: "UE + state", priority: "High", window: "Q1 planning", proof: "Institution & learner adoption evidence" },
+                { stream: "Telangana", inst: "State government", achieve: "Agreement signed", stage: "Activation pending", rag: "amber", action: "Finalise implementation owner, colleges and faculty plan", owner: "UE + state", priority: "High", window: "Q1 planning", proof: "Approved milestones & institution list" },
+                { stream: "Uttar Pradesh", inst: "Invest UP", achieve: "MoU signed", stage: "Pilot design", rag: "blue", action: "Identify universities and feasibility of curriculum integration", owner: "UE + Invest UP", priority: "Medium", window: "Q1 planning", proof: "Institution commitments" },
+                { stream: "Karmayogi Bharat", inst: "iGOT", achieve: "Steering Committee approval", stage: "Legal review", rag: "purple", action: "Agree MoU/content hosting route", owner: "Legal + UE", priority: "High", window: "Pending review", proof: "Executed documentation" },
+                { stream: "MAHE", inst: "University / AI Lab", achieve: "HPC-GPU AI Lab inaugurated Aug 2026", stage: "Utilisation", rag: "green", action: "Define utilisation, research and project measures", owner: "UE + MAHE", priority: "Medium", window: "Q1 2027", proof: "Monthly lab activity evidence" },
+                { stream: "GSV", inst: "University / AI Lab", achieve: "Opening targeted Jan 2027", stage: "Readiness", rag: "amber", action: "Confirm commissioning, launch and faculty activation", owner: "UE + GSV", priority: "High", window: "Jan 2027 planned", proof: "Readiness sign-off" },
+                { stream: "IPU / VSSUT", inst: "Institutional AI Lab", achieve: "Tender / compliance follow-up", stage: "Pending", rag: "amber", action: "Clarify procurement, readiness and grant documentation", owner: "UE + institutions", priority: "Medium", window: "To confirm", proof: "Approved scope and compliance" },
+                { stream: "Industry Challenges", inst: "Salesforce / MongoDB / Snowflake", achieve: "Exploratory challenges", stage: "Exploration", rag: "purple", action: "Agree interest, problems, tools, mentoring and guardrails", owner: "UE + partners", priority: "Medium", window: "To confirm", proof: "Written commitment before announcement" }
+            ],
+            actions: [
+                { id: "A01", priority: "Critical", rag: "red", status: "BLOCKED", item: "Bob student access / alternatives", action: "Obtain CHQ decision on approved hands-on option & communicate partner guidance", owner: "CHQ + UE", window: "Before 2027 launch", ask: "Confirm escalation path", dod: "Approved access model / revised SOW" },
+                { id: "A02", priority: "Critical", rag: "amber", status: "In progress", item: "RFQ#01 contract closure", action: "Resolve final pricing (₹2.35 Cr vs ₹2.99 Cr), insurance, financial and legal approvals", owner: "Procurement + Legal", window: "Before onboarding", ask: "Prioritise commercial closure", dod: "Signed agreement and approved milestones" },
+                { id: "A03", priority: "Critical", rag: "amber", status: "In progress", item: "RFQ#02 selection", action: "Evaluate suppliers and technology feasibility; document recommendation", owner: "Procurement + UE", window: "Before award", ask: "Align scope & affordability", dod: "Selection record and approved SOW" },
+                { id: "A04", priority: "High", rag: "amber", status: "In progress", item: "SkillUp platform mismatch", action: "Reconcile platform registered (69,971), active (10,927), engaged (3,637) with partner evidence", owner: "Platform + SkillUp", window: "Next reporting cycle", ask: "Escalation if unresolved", dod: "Signed reconciliation and exception log" },
+                { id: "A05", priority: "High", rag: "amber", status: "In progress", item: "NxtWave attribution", action: "Reconcile partner and platform learner IDs (3,976)", owner: "Platform + NxtWave", window: "Next reporting cycle", ask: "Support cross-team owner", dod: "Accepted verified count" },
+                { id: "A06", priority: "High", rag: "amber", status: "In progress", item: "Andhra Pradesh rollout", action: "Confirm institution list, integration milestones and owners", owner: "UE + AP", window: "Q1 planning", ask: "State priority alignment", dod: "Activation plan" },
+                { id: "A07", priority: "High", rag: "amber", status: "In progress", item: "Telangana rollout", action: "Convert agreement to implementation schedule", owner: "UE + Telangana", window: "Q1 planning", ask: "State priority alignment", dod: "Approved implementation plan" },
+                { id: "A08", priority: "High", rag: "amber", status: "In progress", item: "GSV AI Lab readiness", action: "Confirm commissioning and January event status", owner: "UE + GSV", window: "Jan 2027 planned", ask: "Escalate slippage", dod: "Readiness checklist" },
+                { id: "A09", priority: "High", rag: "amber", status: "In progress", item: "A2O evidence", action: "Require learner-ID-linked offer letters and verification status", owner: "UE + partners", window: "Next submission", ask: "Agree evidence standard", dod: "Auditable evidence register" },
+                { id: "A10", priority: "Medium", rag: "purple", status: "Waiting", item: "Karmayogi MoU", action: "Resolve government-requested documentation", owner: "Legal + project team", window: "Pending legal review", ask: "Legal guidance", dod: "Executed pathway" }
+            ]
+        };
+
+        let appData = null;
+        let isLiveEditOn = false;
+
+        function loadAppData() {
+            try {
+                const saved = localStorage.getItem("IBM_SKILLSBUILD_MASTER_CONFIG_V3");
+                if (saved) {
+                    appData = JSON.parse(saved);
+                } else {
+                    appData = JSON.parse(JSON.stringify(DEFAULT_CONFIG));
+                }
+            } catch (e) {
+                appData = JSON.parse(JSON.stringify(DEFAULT_CONFIG));
+            }
+        }
+
+        function saveAppData() {
+            localStorage.setItem("IBM_SKILLSBUILD_MASTER_CONFIG_V3", JSON.stringify(appData));
+        }
+
+        function resetToBaseline() {
+            if (confirm("Reset everything back to default layout, titles, targets, and data?")) {
+                appData = JSON.parse(JSON.stringify(DEFAULT_CONFIG));
+                saveAppData();
+                renderAll();
+            }
+        }
+
+        // Live Inline Edit Toggle
+        function toggleLiveEditMode() {
+            isLiveEditOn = !isLiveEditOn;
+            const toggle = document.getElementById('liveEditToggleSwitch');
+            if (isLiveEditOn) {
+                toggle.classList.add('on');
+                document.body.classList.add('live-edit-active');
+            } else {
+                toggle.classList.remove('on');
+                document.body.classList.remove('live-edit-active');
+            }
+            updateContentEditableElements();
+        }
+
+        function updateContentEditableElements() {
+            const elements = document.querySelectorAll('[contenteditable]');
+            elements.forEach(el => {
+                el.setAttribute('contenteditable', isLiveEditOn ? 'true' : 'false');
+            });
+        }
+
+        function handleInlineTextEdit(event, fieldKey) {
+            const text = event.target.innerText.trim();
+            if (appData.general[fieldKey] !== undefined) {
+                appData.general[fieldKey] = text;
+                saveAppData();
+            }
+        }
+
+        function handleInlinePulseEdit(event, idx, subField) {
+            const text = event.target.innerText.trim();
+            if (appData.pulse[idx]) {
+                appData.pulse[idx][subField] = text;
+                saveAppData();
+            }
+        }
+
+        function handleInlineKpiEdit(event, idx, subField) {
+            const text = event.target.innerText.trim();
+            if (appData.kpis[idx]) {
+                if (subField === 'actual' || subField === 'target') {
+                    appData.kpis[idx][subField] = Number(text.replace(/,/g, '')) || 0;
+                } else {
+                    appData.kpis[idx][subField] = text;
+                }
+                saveAppData();
+                renderKpis();
+                updateCharts();
+            }
+        }
+
+        // Chart Registry
+        const chartInstances = {};
+        Chart.defaults.font.family = "'IBM Plex Sans', -apple-system, sans-serif";
+        Chart.defaults.color = '#525252';
+
+        function renderAll() {
+            renderGeneralHeader();
+            renderTabsNav();
+            renderPulseCards();
+            renderKpis();
+            renderSnapshotTable();
+            renderPartners();
+            renderStates();
+            renderActions();
+            updateCharts();
+            updateContentEditableElements();
+        }
+
+        function renderGeneralHeader() {
+            const g = appData.general;
+            document.getElementById('lbl-brand-badge').innerText = g.brandBadge;
+            document.getElementById('lbl-main-title').innerText = g.mainTitle;
+            document.getElementById('lbl-main-subtitle').innerText = g.mainSubtitle;
+            document.getElementById('lbl-chart-1-title').innerText = g.chart1Title;
+            document.getElementById('lbl-chart-1-sub').innerText = g.chart1Sub;
+            document.getElementById('lbl-chart-2-title').innerText = g.chart2Title;
+            document.getElementById('lbl-chart-2-sub').innerText = g.chart2Sub;
+            document.getElementById('lbl-table-1-title').innerText = g.table1Title;
+            document.getElementById('lbl-table-1-sub').innerText = g.table1Sub;
+            document.getElementById('lbl-footer-text').innerText = g.footerText;
+        }
+
+        function renderTabsNav() {
+            const container = document.getElementById('main-tabs-nav-container');
+            container.innerHTML = '';
+            appData.tabs.forEach((tab, idx) => {
+                if (!tab.enabled) return;
+                const isActive = idx === 0 ? 'active' : '';
+                container.innerHTML += `
+                    <button class="tab-btn ${isActive}" onclick="switchTab('${tab.id}')">
+                        <span contenteditable="false" onblur="handleTabRename(${idx}, event)">${tab.label}</span>
+                        ${tab.count ? `<span class="tab-count">${tab.count}</span>` : ''}
+                    </button>
+                `;
+            });
+        }
+
+        function handleTabRename(idx, event) {
+            appData.tabs[idx].label = event.target.innerText.trim();
+            saveAppData();
+        }
+
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.tab-pane').forEach(pane => pane.classList.remove('active'));
+
+            const selectedBtn = Array.from(document.querySelectorAll('.tab-btn')).find(b => b.getAttribute('onclick')?.includes(tabId));
+            if (selectedBtn) selectedBtn.classList.add('active');
+
+            const selectedPane = document.getElementById('tab-' + tabId);
+            if (selectedPane) selectedPane.classList.add('active');
+        }
+
+        function renderPulseCards() {
+            const container = document.getElementById('pulse-cards-container');
+            container.innerHTML = '';
+            appData.pulse.forEach((p, idx) => {
+                container.innerHTML += `
+                    <div class="pulse-card ${p.rag}">
+                        <div class="pulse-header">
+                            <span class="pulse-tag" contenteditable="false" onblur="handleInlinePulseEdit(event, ${idx}, 'tag')">${p.tag}</span>
+                            <span class="badge badge-${p.rag}">${p.rag.toUpperCase()}</span>
+                        </div>
+                        <div class="pulse-title" contenteditable="false" onblur="handleInlinePulseEdit(event, ${idx}, 'title')">${p.title}</div>
+                        <div class="pulse-text" contenteditable="false" onblur="handleInlinePulseEdit(event, ${idx}, 'text')">${p.text}</div>
+                    </div>
+                `;
+            });
+        }
+
+        function renderKpis() {
+            const container = document.getElementById('kpi-cards-container');
+            container.innerHTML = '';
+            appData.kpis.forEach((k, idx) => {
+                const pct = ((k.actual / (k.target || 1)) * 100).toFixed(1);
+                container.innerHTML += `
+                    <div class="kpi-card ${k.color}">
+                        <div class="kpi-title">
+                            <span contenteditable="false" onblur="handleInlineKpiEdit(event, ${idx}, 'title')">${k.title}</span>
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <div class="kpi-value-row">
+                            <div class="kpi-value" contenteditable="false" onblur="handleInlineKpiEdit(event, ${idx}, 'actual')">${k.actual.toLocaleString()}</div>
+                            <div class="kpi-target">/ <span contenteditable="false" onblur="handleInlineKpiEdit(event, ${idx}, 'target')">${k.target.toLocaleString()}</span> Target</div>
+                        </div>
+                        <div class="progress-bar-wrap">
+                            <div class="progress-bar-fill" style="width: ${Math.min(pct, 100)}%; background-color: var(--ibm-${k.color === 'blue' ? 'blue-60' : (k.color === 'teal' ? 'teal-50' : (k.color === 'purple' ? 'purple-60' : (k.color === 'green' ? 'green-50' : (k.color === 'red' ? 'red-60' : 'magenta-60'))))});"></div>
+                        </div>
+                        <div class="kpi-meta">
+                            <span class="pct-achieved pct-med">${pct}% Achieved</span>
+                            <span contenteditable="false" onblur="handleInlineKpiEdit(event, ${idx}, 'basis')">${k.basis}</span>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function renderSnapshotTable() {
+            const tbody = document.getElementById('tbl-snapshot-body');
+            tbody.innerHTML = '';
+            appData.kpis.forEach((k, idx) => {
+                const pct = ((k.actual / (k.target || 1)) * 100).toFixed(1);
+                const variance = k.actual - k.target;
+                tbody.innerHTML += `
+                    <tr>
+                        <td><strong contenteditable="false" onblur="handleInlineKpiEdit(event, ${idx}, 'title')">${k.title}</strong></td>
+                        <td class="mono-num" contenteditable="false" onblur="handleInlineKpiEdit(event, ${idx}, 'actual')">${k.actual.toLocaleString()}</td>
+                        <td class="mono-num" contenteditable="false" onblur="handleInlineKpiEdit(event, ${idx}, 'target')">${k.target.toLocaleString()}</td>
+                        <td><span class="badge badge-green">${pct}%</span></td>
+                        <td class="mono-num" style="color: ${variance >= 0 ? 'var(--ibm-green-50)' : 'var(--ibm-red-60)'};">${variance.toLocaleString()}</td>
+                        <td contenteditable="false" onblur="handleInlineKpiEdit(event, ${idx}, 'basis')">${k.basis}</td>
+                        <td>Core strategic goal for university enablement and hands-on skill delivery.</td>
+                    </tr>
+                `;
+            });
+        }
+
+        function renderPartners() {
+            const tbody = document.getElementById('tbl-partners-body');
+            tbody.innerHTML = '';
+            let totalA2O = 0;
+            let totalUeProj = 0;
+            let totalBobProj = 0;
+            let totalBobProjects = 0;
+
+            appData.partners.forEach((p, index) => {
+                totalA2O += (p.a2o || 0);
+                totalUeProj += (p.ueProj || 0);
+                totalBobProj += (p.bobProj || 0);
+                totalBobProjects += (p.projTarget || 0);
+
+                tbody.innerHTML += `
+                    <tr>
+                        <td><strong contenteditable="false" onblur="handlePartnerCellEdit(${index}, 'name', event)">${p.name}</strong></td>
+                        <td contenteditable="false" onblur="handlePartnerCellEdit(${index}, 'cat', event)">${p.cat}</td>
+                        <td class="mono-num" contenteditable="false" onblur="handlePartnerCellEdit(${index}, 'ueActual', event)">${(p.ueActual || 0).toLocaleString()}</td>
+                        <td class="mono-num" style="color: var(--ibm-blue-70);" contenteditable="false" onblur="handlePartnerCellEdit(${index}, 'ueProj', event)">${(p.ueProj || 0).toLocaleString()}</td>
+                        <td class="mono-num" contenteditable="false" onblur="handlePartnerCellEdit(${index}, 'bobActual', event)">${(p.bobActual || 0).toLocaleString()}</td>
+                        <td class="mono-num" style="color: var(--ibm-teal-50);" contenteditable="false" onblur="handlePartnerCellEdit(${index}, 'bobProj', event)">${(p.bobProj || 0).toLocaleString()}</td>
+                        <td class="mono-num" contenteditable="false" onblur="handlePartnerCellEdit(${index}, 'projActual', event)">${(p.projActual || 0).toLocaleString()}</td>
+                        <td class="mono-num" style="color: var(--ibm-purple-60);" contenteditable="false" onblur="handlePartnerCellEdit(${index}, 'projTarget', event)">${(p.projTarget || 0).toLocaleString()}</td>
+                        <td class="mono-num" style="color: var(--ibm-green-50); font-weight: 700;" contenteditable="false" onblur="handlePartnerCellEdit(${index}, 'a2o', event)">${(p.a2o || 0).toLocaleString()}</td>
+                        <td><span class="badge badge-${p.rag}">${p.status}</span></td>
+                        <td style="max-width: 220px; font-size: 11px;" contenteditable="false" onblur="handlePartnerCellEdit(${index}, 'action', event)">${p.action}</td>
+                        <td>
+                            <button class="btn btn-secondary btn-sm" style="padding: 2px 6px; font-size: 10px; color: var(--ibm-gray-90);" onclick="openMasterAdminModal('partners')">✏️</button>
+                            <button class="btn btn-danger btn-sm" style="padding: 2px 6px; font-size: 10px;" onclick="deletePartner(${index})">🗑️</button>
+                        </td>
+                    </tr>
+                `;
+            });
+
+            // Summary Box
+            document.getElementById('a2o-summary-box').innerHTML = `
+                <div style="display: flex; justify-content: space-between; padding: 10px 14px; background: var(--ibm-green-10); border-radius: 4px;">
+                    <span><strong>Total A2O Opportunities Placed</strong></span>
+                    <span class="mono-num" style="color: var(--ibm-green-50); font-size: 14px;">${totalA2O.toLocaleString()}</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; padding: 10px 14px; background: var(--ibm-blue-10); border-radius: 4px;">
+                    <span><strong>Total Projected UE Learners</strong></span>
+                    <span class="mono-num" style="color: var(--ibm-blue-70);">${totalUeProj.toLocaleString()}</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; padding: 10px 14px; background: var(--ibm-teal-20); border-radius: 4px;">
+                    <span><strong>Total Projected Bob Learners</strong></span>
+                    <span class="mono-num" style="color: var(--ibm-teal-50);">${totalBobProj.toLocaleString()}</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; padding: 10px 14px; background: var(--ibm-purple-20); border-radius: 4px;">
+                    <span><strong>Total Projected Bob Projects</strong></span>
+                    <span class="mono-num" style="color: var(--ibm-purple-60);">${totalBobProjects.toLocaleString()}</span>
+                </div>
+            `;
+        }
+
+        function handlePartnerCellEdit(index, field, event) {
+            const val = event.target.innerText.trim();
+            if (['ueActual', 'ueProj', 'bobActual', 'bobProj', 'projActual', 'projTarget', 'a2o'].includes(field)) {
+                appData.partners[index][field] = Number(val.replace(/,/g, '')) || 0;
+            } else {
+                appData.partners[index][field] = val;
+            }
+            saveAppData();
+            updateCharts();
+        }
+
+        function deletePartner(index) {
+            if (confirm(`Delete partner "${appData.partners[index].name}"?`)) {
+                appData.partners.splice(index, 1);
+                saveAppData();
+                renderPartners();
+                updateCharts();
+            }
+        }
+
+        function addNewPartnerPrompt() {
+            const name = prompt("Enter new Partner / University name:");
+            if (name) {
+                appData.partners.push({
+                    name: name,
+                    cat: "New Partner",
+                    ueActual: 0,
+                    ueProj: 15000,
+                    bobActual: 0,
+                    bobProj: 25000,
+                    projActual: 0,
+                    projTarget: 4000,
+                    a2o: 800,
+                    status: "In onboarding",
+                    rag: "blue",
+                    action: "Curriculum integration and LMS alignment"
+                });
+                saveAppData();
+                renderPartners();
+                updateCharts();
+            }
+        }
+
+        function renderStates() {
+            const tbody = document.getElementById('tbl-states-body');
+            tbody.innerHTML = '';
+            appData.statesAndLabs.forEach((s, idx) => {
+                tbody.innerHTML += `
+                    <tr>
+                        <td><strong contenteditable="false" onblur="handleStateCellEdit(${idx}, 'stream', event)">${s.stream}</strong></td>
+                        <td contenteditable="false" onblur="handleStateCellEdit(${idx}, 'inst', event)">${s.inst}</td>
+                        <td contenteditable="false" onblur="handleStateCellEdit(${idx}, 'achieve', event)">${s.achieve}</td>
+                        <td><span class="badge badge-${s.rag}">${s.stage}</span></td>
+                        <td contenteditable="false" onblur="handleStateCellEdit(${idx}, 'action', event)">${s.action}</td>
+                        <td contenteditable="false" onblur="handleStateCellEdit(${idx}, 'owner', event)">${s.owner}</td>
+                        <td><span class="priority-${s.priority.toLowerCase()}">● ${s.priority}</span></td>
+                        <td contenteditable="false" onblur="handleStateCellEdit(${idx}, 'window', event)">${s.window}</td>
+                        <td contenteditable="false" onblur="handleStateCellEdit(${idx}, 'proof', event)">${s.proof}</td>
+                    </tr>
+                `;
+            });
+        }
+
+        function handleStateCellEdit(idx, field, event) {
+            appData.statesAndLabs[idx][field] = event.target.innerText.trim();
+            saveAppData();
+        }
+
+        function renderActions() {
+            const tbody = document.getElementById('tbl-actions-body');
+            tbody.innerHTML = '';
+            appData.actions.forEach((a, idx) => {
+                tbody.innerHTML += `
+                    <tr style="${a.rag === 'red' ? 'background-color: #fff9f9;' : ''}">
+                        <td><strong contenteditable="false" onblur="handleActionCellEdit(${idx}, 'id', event)">${a.id}</strong></td>
+                        <td><span class="priority-${a.priority.toLowerCase()}">● ${a.priority}</span></td>
+                        <td><span class="badge badge-${a.rag}">${a.status}</span></td>
+                        <td><strong contenteditable="false" onblur="handleActionCellEdit(${idx}, 'item', event)">${a.item}</strong></td>
+                        <td contenteditable="false" onblur="handleActionCellEdit(${idx}, 'action', event)">${a.action}</td>
+                        <td contenteditable="false" onblur="handleActionCellEdit(${idx}, 'owner', event)">${a.owner}</td>
+                        <td contenteditable="false" onblur="handleActionCellEdit(${idx}, 'window', event)">${a.window}</td>
+                        <td><strong contenteditable="false" onblur="handleActionCellEdit(${idx}, 'ask', event)">${a.ask}</strong></td>
+                        <td contenteditable="false" onblur="handleActionCellEdit(${idx}, 'dod', event)">${a.dod}</td>
+                    </tr>
+                `;
+            });
+        }
+
+        function handleActionCellEdit(idx, field, event) {
+            appData.actions[idx][field] = event.target.innerText.trim();
+            saveAppData();
+        }
+
+        function updateCharts() {
+            // Target vs Actual Chart
+            const ctxTarget = document.getElementById('targetVsActualChart')?.getContext('2d');
+            if (ctxTarget) {
+                if (chartInstances.target) chartInstances.target.destroy();
+                const labels = appData.kpis.map(k => k.title);
+                const actuals = appData.kpis.map(k => k.actual);
+                const targets = appData.kpis.map(k => k.target);
+
+                chartInstances.target = new Chart(ctxTarget, {
+                    type: 'bar',
+                    data: {
+                        labels: labels,
+                        datasets: [
+                            { label: 'Reported Actual', data: actuals, backgroundColor: '#0f62fe', borderRadius: 4 },
+                            { label: 'Annual Target', data: targets, backgroundColor: '#e0e0e0', borderRadius: 4 }
+                        ]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: {
+                            y: { beginAtZero: true, grid: { color: '#f0f0f0' } },
+                            x: { grid: { display: false } }
+                        }
+                    }
+                });
+            }
+
+            // Target Mix Donut
+            const ctxMix = document.getElementById('targetMixChart')?.getContext('2d');
+            if (ctxMix) {
+                if (chartInstances.mix) chartInstances.mix.destroy();
+                const labels = appData.kpis.map(k => `${k.title} (${k.target.toLocaleString()})`);
+                const targets = appData.kpis.map(k => k.target);
+
+                chartInstances.mix = new Chart(ctxMix, {
+                    type: 'doughnut',
+                    data: {
+                        labels: labels,
+                        datasets: [{
+                            data: targets,
+                            backgroundColor: ['#0f62fe', '#009d9a', '#8a3ffc', '#ee538b', '#24a148', '#f1c21b'],
+                            borderWidth: 2,
+                            borderColor: '#ffffff'
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } }
+                        },
+                        cutout: '62%'
+                    }
+                });
+            }
+
+            // Partner Projections Bar Chart
+            const ctxProj = document.getElementById('partnerProjectionChart')?.getContext('2d');
+            if (ctxProj) {
+                if (chartInstances.proj) chartInstances.proj.destroy();
+                const labels = appData.partners.map(p => p.name.split(' ')[0]);
+                const ueData = appData.partners.map(p => p.ueProj || 0);
+                const bobData = appData.partners.map(p => p.bobProj || 0);
+
+                chartInstances.proj = new Chart(ctxProj, {
+                    type: 'bar',
+                    data: {
+                        labels: labels,
+                        datasets: [
+                            { label: "2027 UE Proj", data: ueData, backgroundColor: '#0f62fe', borderRadius: 3 },
+                            { label: "2027 Bob Proj", data: bobData, backgroundColor: '#009d9a', borderRadius: 3 }
+                        ]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: {
+                            y: { beginAtZero: true, grid: { color: '#f0f0f0' } },
+                            x: { grid: { display: false } }
+                        }
+                    }
+                });
+            }
+        }
+
+        // Master Admin Modal Logic
+        function openMasterAdminModal(defaultTab = 'general') {
+            const g = appData.general;
+            document.getElementById('adm-brand-badge').value = g.brandBadge;
+            document.getElementById('adm-main-title').value = g.mainTitle;
+            document.getElementById('adm-main-subtitle').value = g.mainSubtitle;
+            document.getElementById('adm-report-date').value = g.reportDate;
+            document.getElementById('adm-chart1-title').value = g.chart1Title;
+            document.getElementById('adm-chart2-title').value = g.chart2Title;
+
+            renderAdminTabsManager();
+            renderAdminKpisManager();
+            renderAdminPulseManager();
+            renderAdminPartnersManager();
+            renderAdminStatesManager();
+            renderAdminActionsManager();
+
+            switchAdminTab(defaultTab);
+            document.getElementById('masterAdminModalOverlay').classList.add('active');
+        }
+
+        function closeMasterAdminModal() {
+            document.getElementById('masterAdminModalOverlay').classList.remove('active');
+        }
+
+        function switchAdminTab(tabKey) {
+            document.querySelectorAll('.modal-tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.admin-pane').forEach(p => p.style.display = 'none');
+
+            document.getElementById(`atab-btn-${tabKey}`)?.classList.add('active');
+            const pane = document.getElementById(`apane-${tabKey}`);
+            if (pane) pane.style.display = 'block';
+        }
+
+        function renderAdminTabsManager() {
+            const container = document.getElementById('adm-tabs-list');
+            container.innerHTML = '';
+            appData.tabs.forEach((tab, idx) => {
+                container.innerHTML += `
+                    <div style="display: flex; gap: 8px; align-items: center; background: var(--ibm-gray-10); padding: 8px 12px; border-radius: 4px;">
+                        <input type="checkbox" ${tab.enabled ? 'checked' : ''} onchange="appData.tabs[${idx}].enabled = this.checked">
+                        <input type="text" value="${tab.label}" onchange="appData.tabs[${idx}].label = this.value" style="flex: 2; font-weight: 600;">
+                        <input type="text" value="${tab.count}" onchange="appData.tabs[${idx}].count = this.value" placeholder="Badge Count" style="flex: 1;">
+                    </div>
+                `;
+            });
+        }
+
+        function renderAdminKpisManager() {
+            const container = document.getElementById('adm-kpis-list');
+            container.innerHTML = '';
+            appData.kpis.forEach((k, idx) => {
+                container.innerHTML += `
+                    <div style="border: 1px solid var(--ibm-gray-20); border-radius: 4px; padding: 10px; background: var(--ibm-gray-10);">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
+                            <input type="text" value="${k.title}" onchange="appData.kpis[${idx}].title = this.value" style="font-weight: 600; width: 60%;">
+                            <button class="btn btn-danger btn-sm" onclick="appData.kpis.splice(${idx}, 1); renderAdminKpisManager();">🗑️ Delete</button>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 8px;">
+                            <div>
+                                <label style="font-size: 10.5px;">Actual</label>
+                                <input type="number" value="${k.actual}" onchange="appData.kpis[${idx}].actual = Number(this.value)">
+                            </div>
+                            <div>
+                                <label style="font-size: 10.5px;">Target</label>
+                                <input type="number" value="${k.target}" onchange="appData.kpis[${idx}].target = Number(this.value)">
+                            </div>
+                            <div>
+                                <label style="font-size: 10.5px;">Basis / Unit</label>
+                                <input type="text" value="${k.basis}" onchange="appData.kpis[${idx}].basis = this.value">
+                            </div>
+                            <div>
+                                <label style="font-size: 10.5px;">Color Theme</label>
+                                <select onchange="appData.kpis[${idx}].color = this.value">
+                                    <option value="blue" ${k.color === 'blue' ? 'selected' : ''}>Blue</option>
+                                    <option value="teal" ${k.color === 'teal' ? 'selected' : ''}>Teal</option>
+                                    <option value="purple" ${k.color === 'purple' ? 'selected' : ''}>Purple</option>
+                                    <option value="magenta" ${k.color === 'magenta' ? 'selected' : ''}>Magenta</option>
+                                    <option value="green" ${k.color === 'green' ? 'selected' : ''}>Green</option>
+                                    <option value="yellow" ${k.color === 'yellow' ? 'selected' : ''}>Yellow</option>
+                                    <option value="red" ${k.color === 'red' ? 'selected' : ''}>Red</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function addNewKpiCardModal() {
+            appData.kpis.push({
+                id: "kpi_" + Date.now(),
+                title: "New Strategic Metric",
+                actual: 10000,
+                target: 50000,
+                basis: "Verified delivery",
+                color: "green"
+            });
+            renderAdminKpisManager();
+        }
+
+        function renderAdminPulseManager() {
+            const container = document.getElementById('adm-pulse-list');
+            container.innerHTML = '';
+            appData.pulse.forEach((p, idx) => {
+                container.innerHTML += `
+                    <div style="border: 1px solid var(--ibm-gray-20); border-radius: 4px; padding: 10px; background: var(--ibm-gray-10);">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
+                            <input type="text" value="${p.title}" onchange="appData.pulse[${idx}].title = this.value" style="font-weight: 600; width: 50%;">
+                            <div style="display: flex; gap: 6px;">
+                                <select onchange="appData.pulse[${idx}].rag = this.value">
+                                    <option value="green" ${p.rag === 'green' ? 'selected' : ''}>Green (Progress)</option>
+                                    <option value="red" ${p.rag === 'red' ? 'selected' : ''}>Red (At Risk)</option>
+                                    <option value="amber" ${p.rag === 'amber' ? 'selected' : ''}>Amber (Data/Pending)</option>
+                                    <option value="purple" ${p.rag === 'purple' ? 'selected' : ''}>Purple (Decision)</option>
+                                </select>
+                                <button class="btn btn-danger btn-sm" onclick="appData.pulse.splice(${idx}, 1); renderAdminPulseManager();">🗑️</button>
+                            </div>
+                        </div>
+                        <input type="text" value="${p.tag}" onchange="appData.pulse[${idx}].tag = this.value" placeholder="Tag (e.g. Key Progress)" style="margin-bottom: 6px; width: 100%;">
+                        <textarea rows="2" onchange="appData.pulse[${idx}].text = this.value" style="width: 100%; font-size: 12px;">${p.text}</textarea>
+                    </div>
+                `;
+            });
+        }
+
+        function addNewPulseCardModal() {
+            appData.pulse.push({
+                id: "p_" + Date.now(),
+                tag: "Operational Focus",
+                rag: "amber",
+                title: "New Strategic Readout Topic",
+                text: "Add detailed narrative context for management here."
+            });
+            renderAdminPulseManager();
+        }
+
+        function renderAdminPartnersManager() {
+            const container = document.getElementById('adm-partners-list');
+            container.innerHTML = '';
+            appData.partners.forEach((p, idx) => {
+                container.innerHTML += `
+                    <div style="border: 1px solid var(--ibm-gray-20); border-radius: 4px; padding: 10px; background: var(--ibm-gray-10);">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
+                            <input type="text" value="${p.name}" onchange="appData.partners[${idx}].name = this.value" style="font-weight: 600; width: 60%;">
+                            <button class="btn btn-danger btn-sm" onclick="appData.partners.splice(${idx}, 1); renderAdminPartnersManager();">🗑️</button>
+                        </div>
+                        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;">
+                            <div><label style="font-size: 10px;">UE Actual</label><input type="number" value="${p.ueActual}" onchange="appData.partners[${idx}].ueActual = Number(this.value)"></div>
+                            <div><label style="font-size: 10px;">UE '27 Proj</label><input type="number" value="${p.ueProj}" onchange="appData.partners[${idx}].ueProj = Number(this.value)"></div>
+                            <div><label style="font-size: 10px;">Bob Actual</label><input type="number" value="${p.bobActual}" onchange="appData.partners[${idx}].bobActual = Number(this.value)"></div>
+                            <div><label style="font-size: 10px;">Bob '27 Proj</label><input type="number" value="${p.bobProj}" onchange="appData.partners[${idx}].bobProj = Number(this.value)"></div>
+                            <div><label style="font-size: 10px;">Bob Proj Act</label><input type="number" value="${p.projActual}" onchange="appData.partners[${idx}].projActual = Number(this.value)"></div>
+                            <div><label style="font-size: 10px;">Bob '27 Proj</label><input type="number" value="${p.projTarget}" onchange="appData.partners[${idx}].projTarget = Number(this.value)"></div>
+                            <div><label style="font-size: 10px; color: var(--ibm-green-50);">A2O Placements</label><input type="number" value="${p.a2o}" onchange="appData.partners[${idx}].a2o = Number(this.value)"></div>
+                            <div><label style="font-size: 10px;">Status</label><input type="text" value="${p.status}" onchange="appData.partners[${idx}].status = this.value"></div>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function addNewPartnerRowAdmin() {
+            appData.partners.push({
+                name: "New Partner / Institution",
+                cat: "2027 Partner",
+                ueActual: 0,
+                ueProj: 15000,
+                bobActual: 0,
+                bobProj: 25000,
+                projActual: 0,
+                projTarget: 4000,
+                a2o: 1000,
+                status: "In delivery",
+                rag: "green",
+                action: "Scope activation"
+            });
+            renderAdminPartnersManager();
+        }
+
+        function renderAdminStatesManager() {
+            const container = document.getElementById('adm-states-list');
+            container.innerHTML = '';
+            appData.statesAndLabs.forEach((s, idx) => {
+                container.innerHTML += `
+                    <div style="border: 1px solid var(--ibm-gray-20); border-radius: 4px; padding: 10px; background: var(--ibm-gray-10);">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 4px;">
+                            <input type="text" value="${s.stream}" onchange="appData.statesAndLabs[${idx}].stream = this.value" style="font-weight: 600; width: 45%;">
+                            <input type="text" value="${s.inst}" onchange="appData.statesAndLabs[${idx}].inst = this.value" style="width: 40%;" placeholder="Institution">
+                            <button class="btn btn-danger btn-sm" onclick="appData.statesAndLabs.splice(${idx}, 1); renderAdminStatesManager();">🗑️</button>
+                        </div>
+                        <input type="text" value="${s.action}" onchange="appData.statesAndLabs[${idx}].action = this.value" placeholder="Pending Action" style="width: 100%; margin-top: 4px;">
+                    </div>
+                `;
+            });
+        }
+
+        function addNewStateRowAdmin() {
+            appData.statesAndLabs.push({
+                stream: "New State Partnership",
+                inst: "Higher Education Dept",
+                achieve: "MoU discussion",
+                stage: "Scoping",
+                rag: "blue",
+                action: "Curriculum integration alignment",
+                owner: "State Lead",
+                priority: "High",
+                window: "Q1 planning",
+                proof: "Signed plan"
+            });
+            renderAdminStatesManager();
+        }
+
+        function renderAdminActionsManager() {
+            const container = document.getElementById('adm-actions-list');
+            container.innerHTML = '';
+            appData.actions.forEach((a, idx) => {
+                container.innerHTML += `
+                    <div style="border: 1px solid var(--ibm-gray-20); border-radius: 4px; padding: 10px; background: var(--ibm-gray-10);">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 4px;">
+                            <strong>${a.id}: <input type="text" value="${a.item}" onchange="appData.actions[${idx}].item = this.value" style="font-weight: 600; width: 55%;"></strong>
+                            <div style="display: flex; gap: 4px;">
+                                <select onchange="appData.actions[${idx}].rag = this.value">
+                                    <option value="red" ${a.rag === 'red' ? 'selected' : ''}>Red (Blocked)</option>
+                                    <option value="amber" ${a.rag === 'amber' ? 'selected' : ''}>Amber (In Progress)</option>
+                                    <option value="green" ${a.rag === 'green' ? 'selected' : ''}>Green (Done)</option>
+                                    <option value="purple" ${a.rag === 'purple' ? 'selected' : ''}>Purple (Waiting)</option>
+                                </select>
+                                <button class="btn btn-danger btn-sm" onclick="appData.actions.splice(${idx}, 1); renderAdminActionsManager();">🗑️</button>
+                            </div>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 6px;">
+                            <input type="text" value="${a.action}" onchange="appData.actions[${idx}].action = this.value" placeholder="Next Action">
+                            <input type="text" value="${a.owner}" onchange="appData.actions[${idx}].owner = this.value" placeholder="Owner">
+                            <input type="text" value="${a.ask}" onchange="appData.actions[${idx}].ask = this.value" placeholder="Leadership Ask">
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function addNewActionRowAdmin() {
+            const nextId = "A" + String(appData.actions.length + 1).padStart(2, '0');
+            appData.actions.push({
+                id: nextId,
+                priority: "High",
+                rag: "amber",
+                status: "In progress",
+                item: "New Priority Workstream",
+                action: "Action plan under definition",
+                owner: "UE Lead",
+                window: "Q1 planning",
+                ask: "Leadership alignment",
+                dod: "Signed agreement"
+            });
+            renderAdminActionsManager();
+        }
+
+        function saveMasterAdminChanges() {
+            const g = appData.general;
+            g.brandBadge = document.getElementById('adm-brand-badge').value;
+            g.mainTitle = document.getElementById('adm-main-title').value;
+            g.mainSubtitle = document.getElementById('adm-main-subtitle').value;
+            g.reportDate = document.getElementById('adm-report-date').value;
+            g.chart1Title = document.getElementById('adm-chart1-title').value;
+            g.chart2Title = document.getElementById('adm-chart2-title').value;
+
+            saveAppData();
+            renderAll();
+            closeMasterAdminModal();
+        }
+
+        // Templates & Excel Generation Handlers
+        function openTemplateModal() {
+            document.getElementById('templateModalOverlay').classList.add('active');
+        }
+
+        function closeTemplateModal() {
+            document.getElementById('templateModalOverlay').classList.remove('active');
+        }
+
+        function downloadTemplateFile(type) {
+            let csv = "";
+            let filename = "";
+
+            if (type === 'kpis') {
+                filename = "01_Executive_KPIs_Template.csv";
+                csv = "Metric_Key,Metric_Display_Name,Reported_Actual,Annual_Target,Unit_Basis,Operational_Context\n" +
+                      "ue_engaged,UE Engaged Learners,142355,250000,Learners (to 31 Oct),Partner-reported core university education enrollment\n" +
+                      "bob_engaged,Bob Engaged Learners,168400,400000,Bob Active Learners,Hands-on IBM Bob product engagement across partner campuses\n" +
+                      "bob_projects,Bob Projects Submitted,28600,75000,Verified Projects,Capstone & course projects submitted via IBM Bob IDE\n" +
+                      "faculty_fdp,Faculty FDP / TTT,5257,9000,Faculty Enabled,Train-the-Trainer certified professors across university depts\n";
+            } else if (type === 'partners') {
+                filename = "02_Partner_Projections_A2O_Template.csv";
+                csv = "Partner_Name,Category,UE_Actual_Learners,UE_2027_Projection,Bob_Actual_Learners,Bob_2027_Projection,Bob_Actual_Projects,Bob_2027_Projects,A2O_Opportunities_Placed,Current_Status,RAG_Status,Key_Action_Blocker\n";
+                appData.partners.forEach(p => {
+                    csv += `"${p.name}","${p.cat}",${p.ueActual || 0},${p.ueProj || 0},${p.bobActual || 0},${p.bobProj || 0},${p.projActual || 0},${p.projTarget || 0},${p.a2o || 0},"${p.status}","${p.rag}","${p.action}"\n`;
+                });
+            } else if (type === 'states') {
+                filename = "03_State_Pathways_Labs_Template.csv";
+                csv = "Workstream,Partner_or_Institution,Current_Achievement,Stage,RAG_Status,Pending_Action,Suggested_Owner,Priority,Planning_Window,Expected_Proof\n";
+                appData.statesAndLabs.forEach(s => {
+                    csv += `"${s.stream}","${s.inst}","${s.achieve}","${s.stage}","${s.rag}","${s.action}","${s.owner}","${s.priority}","${s.window}","${s.proof}"\n`;
+                });
+            } else if (type === 'actions') {
+                filename = "04_Action_Decision_Log_Template.csv";
+                csv = "ID,Priority,RAG_Status,Status_Text,Work_Item,Next_Action,Suggested_Owner,Planning_Window,Leadership_Ask,Definition_of_Done\n";
+                appData.actions.forEach(a => {
+                    csv += `"${a.id}","${a.priority}","${a.rag}","${a.status}","${a.item}","${a.action}","${a.owner}","${a.window}","${a.ask}","${a.dod}"\n`;
+                });
+            }
+
+            const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        function downloadAllTemplatesWorkbook() {
+            if (typeof XLSX === 'undefined') {
+                alert("SheetJS library is loading, please try again in a moment.");
+                return;
+            }
+            const wb = XLSX.utils.book_new();
+
+            // Sheet 1: KPIs
+            const kpiRows = [
+                ["Metric_Key", "Metric_Display_Name", "Reported_Actual", "Annual_Target", "Unit_Basis", "Operational_Context"]
+            ];
+            appData.kpis.forEach(k => {
+                kpiRows.push([k.id, k.title, k.actual, k.target, k.basis, "Strategic Goal"]);
+            });
+            const ws1 = XLSX.utils.aoa_to_sheet(kpiRows);
+            XLSX.utils.book_append_sheet(wb, ws1, "01_Executive_KPIs");
+
+            // Sheet 2: Partners & A2O
+            const partnerRows = [
+                ["Partner_Name", "Category", "UE_Actual_Learners", "UE_2027_Projection", "Bob_Actual_Learners", "Bob_2027_Projection", "Bob_Actual_Projects", "Bob_2027_Projects", "A2O_Opportunities_Placed", "Current_Status", "Key_Action_Blocker"]
+            ];
+            appData.partners.forEach(p => {
+                partnerRows.push([p.name, p.cat, p.ueActual || 0, p.ueProj || 0, p.bobActual || 0, p.bobProj || 0, p.projActual || 0, p.projTarget || 0, p.a2o || 0, p.status, p.action]);
+            });
+            const ws2 = XLSX.utils.aoa_to_sheet(partnerRows);
+            XLSX.utils.book_append_sheet(wb, ws2, "02_Partner_Projections_A2O");
+
+            // Sheet 3: States
+            const stateRows = [
+                ["Workstream", "Partner_or_Institution", "Current_Achievement", "Stage", "RAG_Status", "Pending_Action", "Suggested_Owner", "Priority", "Planning_Window"]
+            ];
+            appData.statesAndLabs.forEach(s => {
+                stateRows.push([s.stream, s.inst, s.achieve, s.stage, s.rag, s.action, s.owner, s.priority, s.window]);
+            });
+            const ws3 = XLSX.utils.aoa_to_sheet(stateRows);
+            XLSX.utils.book_append_sheet(wb, ws3, "03_States_and_Labs");
+
+            // Sheet 4: Actions
+            const actRows = [
+                ["ID", "Priority", "RAG_Status", "Status_Text", "Work_Item", "Next_Action", "Suggested_Owner", "Planning_Window", "Leadership_Ask", "Definition_of_Done"]
+            ];
+            appData.actions.forEach(a => {
+                actRows.push([a.id, a.priority, a.rag, a.status, a.item, a.action, a.owner, a.window, a.ask, a.dod]);
+            });
+            const ws4 = XLSX.utils.aoa_to_sheet(actRows);
+            XLSX.utils.book_append_sheet(wb, ws4, "04_Action_Decision_Log");
+
+            XLSX.writeFile(wb, `IBM_SkillsBuild_UE_Master_Upload_Template_${new Date().toISOString().split('T')[0]}.xlsx`);
+        }
+
+        // Live Excel and CSV File Parser
+        function handleExcelUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const data = new Uint8Array(e.target.result);
+                    const workbook = XLSX.read(data, { type: 'array', raw: true });
+
+                    let updatedItems = [];
+
+                    workbook.SheetNames.forEach(sheetName => {
+                        const sheet = workbook.Sheets[sheetName];
+                        let rows = XLSX.utils.sheet_to_json(sheet, { defval: "" });
+                        if (!rows || rows.length === 0) return;
+
+                        rows = rows.filter(r => {
+                            const firstVal = String(Object.values(r)[0] || '').trim();
+                            return !firstVal.startsWith('#');
+                        });
+                        if (rows.length === 0) return;
+
+                        const firstRowKeys = Object.keys(rows[0]).map(k => k.trim().toLowerCase().replace(/[\s_-]/g, ''));
+
+                        // 1. Partner Data
+                        const isPartnerSheet = firstRowKeys.some(k => k.includes('partner') || k.includes('ueactual') || k.includes('bobactual') || k.includes('a2o') || k.includes('ue2027'));
+                        if (isPartnerSheet || sheetName.toLowerCase().includes('partner') || sheetName.includes('02')) {
+                            let count = 0;
+                            rows.forEach(r => {
+                                const norm = {};
+                                Object.keys(r).forEach(k => { norm[k.trim().toLowerCase().replace(/[\s_-]/g, '')] = r[k]; });
+
+                                const pName = norm['partnername'] || norm['partner'] || norm['institution'] || norm['name'] || '';
+                                if (!pName || String(pName).startsWith('#')) return;
+
+                                let partner = appData.partners.find(p => p.name.toLowerCase().includes(pName.toLowerCase()) || pName.toLowerCase().includes(p.name.toLowerCase()));
+                                if (!partner) {
+                                    partner = {
+                                        name: String(pName),
+                                        cat: String(norm['category'] || norm['cat'] || 'Partner'),
+                                        ueActual: 0, ueProj: 0, bobActual: 0, bobProj: 0, projActual: 0, projTarget: 0, a2o: 0,
+                                        status: String(norm['currentstatus'] || norm['status'] || 'In delivery'),
+                                        rag: String(norm['ragstatus'] || norm['rag'] || 'green').toLowerCase(),
+                                        action: String(norm['keyactionblocker'] || norm['action'] || norm['nextaction'] || '')
+                                    };
+                                    appData.partners.push(partner);
+                                }
+
+                                if (norm['ueactuallearners'] !== undefined || norm['ueactual'] !== undefined) {
+                                    partner.ueActual = Number(norm['ueactuallearners'] !== undefined && norm['ueactuallearners'] !== "" ? norm['ueactuallearners'] : (norm['ueactual'] !== undefined && norm['ueactual'] !== "" ? norm['ueactual'] : partner.ueActual)) || 0;
+                                }
+                                if (norm['ue2027projection'] !== undefined || norm['ueproj'] !== undefined || norm['ue2027proj'] !== undefined) {
+                                    partner.ueProj = Number(norm['ue2027projection'] !== undefined && norm['ue2027projection'] !== "" ? norm['ue2027projection'] : (norm['ueproj'] !== undefined && norm['ueproj'] !== "" ? norm['ueproj'] : (norm['ue2027proj'] !== undefined && norm['ue2027proj'] !== "" ? norm['ue2027proj'] : partner.ueProj))) || 0;
+                                }
+                                if (norm['bobactuallearners'] !== undefined || norm['bobactual'] !== undefined) {
+                                    partner.bobActual = Number(norm['bobactuallearners'] !== undefined && norm['bobactuallearners'] !== "" ? norm['bobactuallearners'] : (norm['bobactual'] !== undefined && norm['bobactual'] !== "" ? norm['bobactual'] : partner.bobActual)) || 0;
+                                }
+                                if (norm['bob2027projection'] !== undefined || norm['bobproj'] !== undefined || norm['bob2027proj'] !== undefined) {
+                                    partner.bobProj = Number(norm['bob2027projection'] !== undefined && norm['bob2027projection'] !== "" ? norm['bob2027projection'] : (norm['bobproj'] !== undefined && norm['bobproj'] !== "" ? norm['bobproj'] : (norm['bob2027proj'] !== undefined && norm['bob2027proj'] !== "" ? norm['bob2027proj'] : partner.bobProj))) || 0;
+                                }
+                                if (norm['bobactualprojects'] !== undefined || norm['projactual'] !== undefined || norm['bobprojactual'] !== undefined) {
+                                    partner.projActual = Number(norm['bobactualprojects'] !== undefined && norm['bobactualprojects'] !== "" ? norm['bobactualprojects'] : (norm['projactual'] !== undefined && norm['projactual'] !== "" ? norm['projactual'] : (norm['bobprojactual'] !== undefined && norm['bobprojactual'] !== "" ? norm['bobprojactual'] : partner.projActual))) || 0;
+                                }
+                                if (norm['bob2027projects'] !== undefined || norm['projtarget'] !== undefined || norm['bob2027proj'] !== undefined) {
+                                    partner.projTarget = Number(norm['bob2027projects'] !== undefined && norm['bob2027projects'] !== "" ? norm['bob2027projects'] : (norm['projtarget'] !== undefined && norm['projtarget'] !== "" ? norm['projtarget'] : (norm['bob2027proj'] !== undefined && norm['bob2027proj'] !== "" ? norm['bob2027proj'] : partner.projTarget))) || 0;
+                                }
+                                if (norm['a2oopportunitiesplaced'] !== undefined || norm['a2oplacements'] !== undefined || norm['a2o'] !== undefined) {
+                                    partner.a2o = Number(norm['a2oopportunitiesplaced'] !== undefined && norm['a2oopportunitiesplaced'] !== "" ? norm['a2oopportunitiesplaced'] : (norm['a2oplacements'] !== undefined && norm['a2oplacements'] !== "" ? norm['a2oplacements'] : (norm['a2o'] !== undefined && norm['a2o'] !== "" ? norm['a2o'] : partner.a2o))) || 0;
+                                }
+                                if (norm['currentstatus'] || norm['status']) partner.status = String(norm['currentstatus'] || norm['status']);
+                                if (norm['ragstatus'] || norm['rag']) partner.rag = String(norm['ragstatus'] || norm['rag']).toLowerCase();
+                                if (norm['keyactionblocker'] || norm['action']) partner.action = String(norm['keyactionblocker'] || norm['action']);
+                                count++;
+                            });
+                            updatedItems.push(`${count} Partner records`);
+                        }
+
+                        // 2. KPIs Data
+                        const isKpiSheet = firstRowKeys.some(k => k.includes('metrickey') || k.includes('reportedactual') || k.includes('annualtarget'));
+                        if (isKpiSheet || sheetName.toLowerCase().includes('kpi') || sheetName.toLowerCase().includes('executive') || sheetName.includes('01')) {
+                            let kCount = 0;
+                            rows.forEach(r => {
+                                const norm = {};
+                                Object.keys(r).forEach(k => { norm[k.trim().toLowerCase().replace(/[\s_-]/g, '')] = r[k]; });
+                                const key = String(norm['metrickey'] || norm['metric'] || norm['metricdisplayname'] || '').toLowerCase();
+                                const act = Number(norm['reportedactual'] || norm['actual'] || 0);
+                                const tgt = Number(norm['annualtarget'] || norm['target'] || 0);
+
+                                appData.kpis.forEach(k => {
+                                    if (key.includes(k.id.toLowerCase()) || key.includes(k.title.toLowerCase().split(' ')[0])) {
+                                        if (act > 0) k.actual = act;
+                                        if (tgt > 0) k.target = tgt;
+                                        kCount++;
+                                    }
+                                });
+                            });
+                            if (kCount > 0) updatedItems.push(`${kCount} KPI Targets`);
+                        }
+                    });
+
+                    event.target.value = '';
+
+                    if (updatedItems.length > 0) {
+                        saveAppData();
+                        renderAll();
+                        alert(`✅ Successfully updated:\n• ${updatedItems.join('\n• ')}\n\nDashboard is refreshed!`);
+                    } else {
+                        alert("⚠️ File was read, but no matching column headers were identified.");
+                    }
+                } catch (err) {
+                    alert("Error parsing CSV / Excel file: " + err.message);
+                }
+            };
+            reader.readAsArrayBuffer(file);
+        }
+
+        function exportUpdatedHTML(customFilename) {
+            let cloneDoc = document.documentElement.cloneNode(true);
+
+            // Remove active edit mode classes
+            cloneDoc.classList.remove('live-edit-active');
+            const noticeBar = cloneDoc.querySelector('.live-edit-notice-bar');
+            if (noticeBar) noticeBar.classList.remove('active');
+            const toggleSwitch = cloneDoc.querySelector('#liveEditToggleSwitch');
+            if (toggleSwitch) toggleSwitch.classList.remove('on');
+
+            let htmlContent = "<!DOCTYPE html>\n" + cloneDoc.outerHTML;
+
+            // Bake current appData directly into DEFAULT_CONFIG in the exported HTML
+            // so anyone visiting the live URL sees the updated data immediately without needing localStorage
+            const configJson = JSON.stringify(appData, null, 4);
+            htmlContent = htmlContent.replace(
+                /const DEFAULT_CONFIG = \{[\s\S]*?\n\s*\};\s*\n\s*let appData/m,
+                `const DEFAULT_CONFIG = ${configJson};\n\n        let appData`
+            );
+
+            const filename = customFilename || `IBM_SkillsBuild_UE_Leadership_Dashboard_${new Date().toISOString().split('T')[0]}.html`;
+            const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            loadAppData();
+            renderAll();
+        });
+    </script>
+</body>
+</html>
