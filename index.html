@@ -1407,10 +1407,10 @@
                 { id: "templates-view", label: "6. Data Templates & Governance", count: "", enabled: true }
             ],
             kpis: [
-                { id: "engaged", title: "UE Engaged Learners", actual: 142355, target: 250000, basis: "2026-27 partner-reported, to 31 Oct", color: "blue" },
-                { id: "bobEngaged", title: "IBM Bob Engaged Learners", actual: 168400, target: 400000, basis: "Active Bob platform learners", color: "teal" },
-                { id: "bobProjects", title: "IBM Bob Projects Submitted", actual: 28600, target: 75000, basis: "Verified Bob capstone projects", color: "purple" },
-                { id: "faculty", title: "Faculty FDP / TTT", actual: 5257, target: 9000, basis: "To 31 Oct", color: "magenta" }
+                { id: "engaged", title: "UE Engaged Learners", actual: 425416, target: 250000, basis: "2026-27 Engaged Learners", color: "blue" },
+                { id: "bobEngaged", title: "IBM Bob Engaged Learners", actual: 185553, target: 400000, basis: "2026-27 Bob Engaged Learners", color: "teal" },
+                { id: "bobProjects", title: "IBM Bob Projects Submitted", actual: 6900, target: 75000, basis: "Verified Bob capstone projects", color: "purple" },
+                { id: "faculty", title: "Faculty FDP / TTT", actual: 5257, target: 6900, basis: "Faculty completing FDP session", color: "magenta" }
             ],
             pulse: [
                 { id: "p1", tag: "Key Progress", rag: "green", title: "Institutional Pathways & AI Labs", text: "MAHE HPC-GPU AI Lab opened (Aug 2026). AP (APSCHE / APSSDC) NCVET-aligned Naipunyam pathway, Telangana & Invest UP state agreements establish institutional scale." },
@@ -2182,10 +2182,10 @@
             if (type === 'kpis') {
                 filename = "01_Executive_KPIs_Template.csv";
                 csv = "Metric_Key,Metric_Display_Name,Reported_Actual,Annual_Target,Unit_Basis,Operational_Context\n" +
-                      "ue_engaged,UE Engaged Learners,142355,250000,Learners (to 31 Oct),Partner-reported core university education enrollment\n" +
-                      "bob_engaged,Bob Engaged Learners,168400,400000,Bob Active Learners,Hands-on IBM Bob product engagement across partner campuses\n" +
-                      "bob_projects,Bob Projects Submitted,28600,75000,Verified Projects,Capstone & course projects submitted via IBM Bob IDE\n" +
-                      "faculty_fdp,Faculty FDP / TTT,5257,9000,Faculty Enabled,Train-the-Trainer certified professors across university depts\n";
+                      "ue_engaged,UE Engaged Learners,425416,250000,Learners (2026-27),Partner-reported core university education enrollment\n" +
+                      "bob_engaged,Bob Engaged Learners,185553,400000,Bob Active Learners,Hands-on IBM Bob product engagement across partner campuses\n" +
+                      "bob_projects,Bob Projects Submitted,6900,75000,Verified Projects,Capstone & course projects submitted via IBM Bob IDE\n" +
+                      "faculty_fdp,Faculty FDP / TTT,5257,6900,Faculty Enabled,Train-the-Trainer certified professors across university depts\n";
             } else if (type === 'partners') {
                 filename = "02_Partner_Projections_A2O_Template.csv";
                 csv = "Partner_Name,Category,UE_Actual_Learners,UE_2027_Projection,Bob_Actual_Learners,Bob_2027_Projection,Bob_Actual_Projects,Bob_2027_Projects,A2O_Opportunities_Placed,Current_Status,RAG_Status,Key_Action_Blocker\n";
