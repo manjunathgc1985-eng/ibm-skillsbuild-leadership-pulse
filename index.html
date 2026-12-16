@@ -1457,7 +1457,7 @@
 
         function loadAppData() {
             try {
-                const saved = localStorage.getItem("IBM_SKILLSBUILD_MASTER_CONFIG_V3");
+                const saved = localStorage.getItem("IBM_SKILLSBUILD_MASTER_CONFIG_V4");
                 if (saved) {
                     appData = JSON.parse(saved);
                 } else {
@@ -1469,7 +1469,7 @@
         }
 
         function saveAppData() {
-            localStorage.setItem("IBM_SKILLSBUILD_MASTER_CONFIG_V3", JSON.stringify(appData));
+            localStorage.setItem("IBM_SKILLSBUILD_MASTER_CONFIG_V4", JSON.stringify(appData));
         }
 
         function resetToBaseline() {
