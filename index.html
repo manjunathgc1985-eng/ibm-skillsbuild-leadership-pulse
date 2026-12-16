@@ -1403,7 +1403,7 @@
                 { id: "partners", label: "2. Partner Projections & A2O Pipeline", count: "8 Partners", enabled: true },
                 { id: "states-labs", label: "3. State Pathways & AI Labs", count: "8 Workstreams", enabled: true },
                 { id: "procurement", label: "4. 2027 Onboarding & RFQ Pipeline", count: "RFQ #01 / #02", enabled: true },
-                { id: "actions", label: "5. Action & Decision Log", count: "10 Items", enabled: true },
+                { id: "actions", label: "5. Action & Decision Log", count: "11 Items", enabled: true },
                 { id: "templates-view", label: "6. Data Templates & Governance", count: "", enabled: true }
             ],
             kpis: [
@@ -1448,7 +1448,8 @@
                 { id: "A07", priority: "High", rag: "amber", status: "In progress", item: "Telangana rollout", action: "Convert agreement to implementation schedule", owner: "UE + Telangana", window: "Q1 planning", ask: "State priority alignment", dod: "Approved implementation plan" },
                 { id: "A08", priority: "High", rag: "amber", status: "In progress", item: "GSV AI Lab readiness", action: "Confirm commissioning and January event status", owner: "UE + GSV", window: "Jan 2027 planned", ask: "Escalate slippage", dod: "Readiness checklist" },
                 { id: "A09", priority: "High", rag: "amber", status: "In progress", item: "A2O evidence", action: "Require learner-ID-linked offer letters and verification status", owner: "UE + partners", window: "Next submission", ask: "Agree evidence standard", dod: "Auditable evidence register" },
-                { id: "A10", priority: "Medium", rag: "purple", status: "Waiting", item: "Karmayogi MoU", action: "Resolve government-requested documentation", owner: "Legal + project team", window: "Pending legal review", ask: "Legal guidance", dod: "Executed pathway" }
+                { id: "A10", priority: "Critical", rag: "purple", status: "Waiting", item: "Karmayogi MoU", action: "Resolve government-requested documentation", owner: "Legal + project team", window: "Pending legal review", ask: "Legal guidance", dod: "Executed pathway" },
+                { id: "A11", priority: "Critical", rag: "purple", status: "Waiting", item: "NASSCOM FSP", action: "Next steps to be confirmed", owner: "To be confirmed", window: "To be confirmed", ask: "Confirm NASSCOM FSP scope and owner", dod: "Agreed action plan" }
             ]
         };
 
@@ -1457,7 +1458,7 @@
 
         function loadAppData() {
             try {
-                const saved = localStorage.getItem("IBM_SKILLSBUILD_MASTER_CONFIG_V4");
+                const saved = localStorage.getItem("IBM_SKILLSBUILD_MASTER_CONFIG_V5");
                 if (saved) {
                     appData = JSON.parse(saved);
                 } else {
@@ -1469,7 +1470,7 @@
         }
 
         function saveAppData() {
-            localStorage.setItem("IBM_SKILLSBUILD_MASTER_CONFIG_V4", JSON.stringify(appData));
+            localStorage.setItem("IBM_SKILLSBUILD_MASTER_CONFIG_V5", JSON.stringify(appData));
         }
 
         function resetToBaseline() {
