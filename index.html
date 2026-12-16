@@ -39,7 +39,7 @@
             --ibm-red-60: #da1e28;
             --ibm-red-10: #fff1f1;
             --ibm-magenta-60: #ee538b;
-
+            
             --font-main: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
             --font-mono: 'IBM Plex Mono', monospace;
             --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.08);
@@ -711,7 +711,7 @@
         <div class="header-actions">
             <!-- Hidden Excel file input -->
             <input type="file" id="excelFileInput" accept=".xlsx, .xls, .csv" style="display: none;" onchange="handleExcelUpload(event)">
-
+            
             <!-- Live Inline Edit Toggle -->
             <div class="live-edit-toggle-wrap" onclick="toggleLiveEditMode()" title="Toggle direct in-browser point-and-click inline editing on any title, text, or number">
                 <span style="font-weight: 600; font-size: 11.5px;">⚡ Live Inline Edit</span>
@@ -1067,7 +1067,7 @@
             </div>
 
             <div class="rfq-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px;">
-
+                
                 <div class="card" style="border: 1px solid var(--ibm-gray-20);">
                     <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
                         <h3 style="font-size: 14.5px; font-weight: 600;">RFQ #01: Preferred Supplier</h3>
@@ -1162,7 +1162,7 @@
                 </p>
 
                 <div class="template-card-grid">
-
+                    
                     <div class="template-card">
                         <div>
                             <h4>1. Executive KPIs Template</h4>
@@ -1211,7 +1211,7 @@
                 <button class="btn btn-secondary btn-sm" style="color: var(--ibm-gray-80);" onclick="closeMasterAdminModal()">✕ Close</button>
             </div>
             <div class="modal-body">
-
+                
                 <div class="modal-nav-tabs">
                     <button class="modal-tab-btn active" id="atab-btn-general" onclick="switchAdminTab('general')">1. Header & Titles</button>
                     <button class="modal-tab-btn" id="atab-btn-tabs" onclick="switchAdminTab('tabs')">2. Navigation Tabs</button>
@@ -1335,7 +1335,7 @@
                 <p style="font-size: 12.5px; color: var(--ibm-gray-80); margin-bottom: 14px;">
                     Choose a template below to download a pre-formatted spreadsheet. Fill in your weekly numbers and upload via the <strong>📂 Upload File</strong> button:
                 </p>
-
+                
                 <div class="template-card-grid">
                     <div class="template-card">
                         <div>
@@ -1457,7 +1457,7 @@
 
         function loadAppData() {
             try {
-                const saved = localStorage.getItem("IBM_SKILLSBUILD_MASTER_CONFIG_V4");
+                const saved = localStorage.getItem("IBM_SKILLSBUILD_MASTER_CONFIG_V3");
                 if (saved) {
                     appData = JSON.parse(saved);
                 } else {
@@ -1469,7 +1469,7 @@
         }
 
         function saveAppData() {
-            localStorage.setItem("IBM_SKILLSBUILD_MASTER_CONFIG_V4", JSON.stringify(appData));
+            localStorage.setItem("IBM_SKILLSBUILD_MASTER_CONFIG_V3", JSON.stringify(appData));
         }
 
         function resetToBaseline() {
@@ -2277,7 +2277,7 @@
                 try {
                     const data = new Uint8Array(e.target.result);
                     const workbook = XLSX.read(data, { type: 'array', raw: true });
-
+                    
                     let updatedItems = [];
 
                     workbook.SheetNames.forEach(sheetName => {
@@ -2292,7 +2292,7 @@
                         if (rows.length === 0) return;
 
                         const firstRowKeys = Object.keys(rows[0]).map(k => k.trim().toLowerCase().replace(/[\s_-]/g, ''));
-
+                        
                         // 1. Partner Data
                         const isPartnerSheet = firstRowKeys.some(k => k.includes('partner') || k.includes('ueactual') || k.includes('bobactual') || k.includes('a2o') || k.includes('ue2027'));
                         if (isPartnerSheet || sheetName.toLowerCase().includes('partner') || sheetName.includes('02')) {
@@ -2387,7 +2387,7 @@
 
         function exportUpdatedHTML(customFilename) {
             let cloneDoc = document.documentElement.cloneNode(true);
-
+            
             // Remove active edit mode classes
             cloneDoc.classList.remove('live-edit-active');
             const noticeBar = cloneDoc.querySelector('.live-edit-notice-bar');
